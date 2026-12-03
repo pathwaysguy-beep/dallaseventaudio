@@ -9,6 +9,17 @@ side (leads, analytics figures, the open to-do list) lives in the "Dallas Event
 Audio" project in Steve's Claude account, in its DEA status file, because this
 repo is public. Nothing important lives only in a chat.
 
+Bundle 149 (3 December 2026): review counts brought up to date. Google went
+from 41 to 51, so the footer line on every page, the home page why-card, the
+David's Bridal page and the Google cards on /contact, /thank-you and
+/what-others-are-saying now say 51. The four-platform total on the home and
+thank-you pages is 196 (89 WeddingWire, 44 The Knot, 51 Google, 12 Yelp) and
+the six-platform total on the reviews page is 202. Two new Google reviews
+(A Woolard, El Gardner) lead the "Newest on Google" wall. The Knot sameAs link
+in the home page schema now uses the hurst-tx URL, matching the seven other
+Knot links on the site. Counts are refreshed only when ten or more new reviews
+have built up.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
