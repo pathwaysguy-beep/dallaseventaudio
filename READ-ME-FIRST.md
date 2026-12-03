@@ -1,7 +1,7 @@
 # Read me first: where the rebuild stands, and how to pick it up cold
 
-Written 7 September 2026, with this opening brought up to date on 25 November
-2026 (bundle 145) so that any new session, on any machine, can resume without
+Written 7 September 2026, with this opening brought up to date on 2 December
+2026 (bundle 148) so that any new session, on any machine, can resume without
 the chat that got us here. Everything that matters lives in one of
 three places: this repo, the `dea-*` skills saved in Steve's Claude account
 (eleven of them as of 12 October), and the Cloudflare account. The private
@@ -1470,3 +1470,38 @@ SEO diff passes on all 59.
   BlogPosting description and dateModified, an "Updated" date beside the
   published date, and a new blog card excerpt.
 - Recheck in about four weeks: whether Search Console indexes the outdoor post.
+
+## Content Signals and Link headers (bundle 147, 2 December 2026)
+
+- Why: Cloudflare's agent readiness scan (isitagentready.com, content site
+  profile) scored the site 43 of 100 and failed it on Content Signals and Link
+  headers. After the push it scored 71, Level 2, with both passing.
+- robots.txt: every one of the 13 groups carries
+  `Content-Signal: search=yes, ai-input=yes, ai-train=yes`. Steve's decision of
+  2 December 2026: search, AI answers and AI training are all allowed. The line
+  is repeated in each group because a crawler reads only the group that names
+  it. Add it to any new group.
+- _headers: a `/` rule sends a Link header on the home page only, pointing at
+  /llms.txt (rel describedby) and /sitemap.xml (rel sitemap).
+- Still failing on purpose: Markdown negotiation (Cloudflare's switch needs a
+  paid plan) and DNS for AI Discovery (for sites that run agent services).
+  Search for Agents is a Cloudflare dashboard switch and is Steve's to turn on.
+
+## DJ table wording (bundle 148, 2 December 2026; replaces the unpushed 146)
+
+- Steve, 26 November: keep it simple. The DJ furniture is a 6-foot black DJ
+  table with adjustable height and a black facade, an optional upgrade with
+  any DJ equipment rental.
+- /equipment-list, DJ table and facade card: "Need a DJ booth setup? Add our
+  6-foot black DJ table with adjustable height and a black facade. It is an
+  optional upgrade with any DJ equipment rental." The booth monitors mention
+  and the DJ services link are gone from that card.
+- /rent-sound-equipment/cdj-rental-dallas: the DJ table card and its spec
+  line, the "Do you rent a DJ booth?" answer (visible copy and FAQPage schema
+  together) and the DJ table Offer description carry the same wording. The
+  Offer name "DJ table and facade rental" and the "DJ table rental" heading
+  stay for search.
+- Bundle 146 was built on 26 November in another chat and never pushed. This
+  bundle was rebuilt from the status notes against the current origin, so the
+  CDJ page sentences may differ in small ways from the lost build.
+
