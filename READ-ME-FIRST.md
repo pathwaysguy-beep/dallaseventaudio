@@ -20,6 +20,14 @@ in the home page schema now uses the hurst-tx URL, matching the seven other
 Knot links on the site. Counts are refreshed only when ten or more new reviews
 have built up.
 
+Bundle 150 (3 December 2026): /corporate-events retitled "Corporate Event AV
+Company in Dallas | Dallas Event Audio" with a new description (Steve's go, 3
+December). The 13 November "AV company" title had not moved those terms, and
+Search Console shows the page for corporate event AV and corporate AV services
+searches. Four pages that talk about corporate work now link up to it from
+their prose: the projector page and the trending AV, corporate event audio and
+event planning posts. The slug is unchanged.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
