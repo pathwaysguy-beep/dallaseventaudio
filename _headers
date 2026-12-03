@@ -108,3 +108,9 @@ https://:branch.dallaseventaudio.pages.dev/*
 /search-index.json
   Cache-Control: public, max-age=3600
   X-Robots-Tag: noindex
+
+# Agent discovery (bundle 147). Link headers on the home page point AI agents
+# at the plain-text guide and the sitemap (RFC 8288). The pattern is the home
+# page only, so nothing else gains a header.
+/
+  Link: </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"
