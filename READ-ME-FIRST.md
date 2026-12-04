@@ -28,6 +28,16 @@ searches. Four pages that talk about corporate work now link up to it from
 their prose: the projector page and the trending AV, corporate event audio and
 event planning posts. The slug is unchanged.
 
+Bundle 151 (3 December 2026): favicon and Apple touch icon link tags on every
+page. /favicon.ico and /apple-touch-icon.png were already at the repo root but
+no page pointed at them, which a Seobility scan of the home page flagged. The
+two link tags sit at the top of `tools/chrome/fonts.html`, so the chrome sync
+carries them to all 86 synced pages. /davidsbridalfrisco keeps its own icon
+tag. The same scan's alt text flag was checked and left: the three images
+with the alt "Dallas Event Audio" are the logo, and the empty alt is the video
+thumbnail inside a labeled play button. The home page title and H1 wording
+flags wait for the mid-December read after the core update.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
