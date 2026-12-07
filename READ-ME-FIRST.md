@@ -38,6 +38,17 @@ with the alt "Dallas Event Audio" are the logo, and the empty alt is the video
 thumbnail inside a labeled play button. The home page title and H1 wording
 flags wait for the mid-December read after the core update.
 
+Bundle 153 (7 December 2026): new gig post,
+/post/corporate-dj-services-black-friday-week, seven days of DJ services for
+3,000 employees on a warehouse floor during Black Friday week. The client is
+left unnamed on Steve's call. One portrait photo at 3:4 in images/blog, capped
+at 1200 wide because the source was 1536; re-export if the original turns up.
+/services-dj (Corporate DJ card) and /corporate-events (holiday parties and
+team celebrations card) each link to it from their prose. Blog index card and
+schema, sitemap, _pages.json, llms files and the search index all carry it.
+Bundle 152 was an earlier build of this post that was never pushed; 153
+replaces it.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
