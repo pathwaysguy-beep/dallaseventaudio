@@ -1545,3 +1545,18 @@ SEO diff passes on all 59.
   bundle was rebuilt from the status notes against the current origin, so the
   CDJ page sentences may differ in small ways from the lost build.
 
+
+## Two old URLs redirected (bundle 154, 7 December 2026)
+
+- Bing Webmaster Tools (Site Explorer, read 7 December) listed two URLs it
+  still crawls that returned the 404 page: /aboutus (the old Wix about page)
+  and /cold-spark-machine-rental (a second cold sparks URL that the 9 October
+  retirement missed). Both were confirmed as 404 on the live site first.
+- `_redirects` now sends /aboutus to /our-story and
+  /cold-spark-machine-rental to /services-extra, the same page
+  /rent-cold-sparks goes to. Plain, trailing slash and `.html` forms each.
+- Neither URL is in the sitemap, the chrome or any in-body link, so no page
+  changed.
+- Bing notes: claude/bing-webmaster-2026-12-07.md and its part 2 in the
+  project. Bing's robots.txt tester reports the Content-Signal lines as
+  errors; that is the tester, and nothing is blocked. Leave them.
