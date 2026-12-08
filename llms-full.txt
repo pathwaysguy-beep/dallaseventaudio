@@ -6180,7 +6180,7 @@ Package one
 ## Ultra short throw projector rental and ambient light rejecting screens for bright rooms
 Rig Epson PowerLite 700U · 150 inch CLR screen · ultra short throw
 This is the setup for a room that stays lit. The Epson PowerLite 700U is a 4,000 lumen WUXGA laser projector that sits inches from the screen instead of across the room, and it is paired with an Elite Screens Light-On CLR StarBright ambient light rejecting screen at 150 inches. The screen surface is built to reject the light coming down from the ceiling and accept only the light coming up from the projector, so the image holds its contrast with the house lights on.
-Because the throw distance is inches rather than feet, the beam clears the room, so your slide stays clean and the middle of the room stays open for seating. Lobbies, hotel prefunction space, retail activations, reception areas and glass-walled conference rooms are all rooms we bring this setup to. Clients stop asking us whether they can dim the lights, because the image holds either way. The conference stage on our corporate page, a hotel ballroom with the house lights up and the windows uncovered, is that screen doing its job. At a product launch keynote at the Frontiers of Flight Museum , presenters stood directly in front of this screen in a daylit hangar and their slides stayed whole behind them.
+Because the throw distance is inches rather than feet, the beam clears the room, so your slide stays clean and the middle of the room stays open for seating. Lobbies, hotel prefunction space, retail activations, reception areas and glass-walled conference rooms are all rooms we bring this setup to. Clients stop asking us whether they can dim the lights, because the image holds either way. The conference stage on our corporate page, a hotel ballroom with the house lights up and the windows uncovered, is that screen doing its job. At a product launch keynote at the Frontiers of Flight Museum , presenters stood directly in front of this screen in a daylit hangar and their slides stayed whole behind them. In a hotel meeting room in Willow Park, the same screen ran alongside two 65 inch TVs for a corporate dashboard demo .
 An ultra short throw projector on the stage at the base of an ambient light rejecting screen during a product launch keynote at the Frontiers of Flight Museum, with daylight in the hangar and the presenter standing in front of his slides.
 Package two
 ## Long throw projector rental for ballrooms and larger rooms
@@ -6442,7 +6442,7 @@ Southlake
 Richardson
 Hurst
 Events we cover with this inventory: corporate meetings and conferences, trade shows and brand activations, weddings and receptions, rehearsal dinners and private parties, galas and fundraisers, house of worship services, school and university events, and covered outdoor events. If your venue sits outside that radius, ask anyway and we will tell you honestly whether the trip works for your date.
-If you want more background before you request a quote, our guide to projector rental in Dallas, TX covers the bigger screens, and the equipment list shows the TVs alongside the projectors and screens they share a truck with.
+If you want more background before you request a quote, our guide to projector rental in Dallas, TX covers the bigger screens, and the equipment list shows the TVs alongside the projectors and screens they share a truck with. For a recent job, read how we set two 65 inch TVs beside a projector screen for a corporate demo in Willow Park .
 Goes with
 ## What else goes in the room
 ### Projector and screen rental
@@ -7561,7 +7561,7 @@ CO2
 Live streaming
 TVs
 Search venues or cities
-325 venues
+326 venues
 That venue would be a new one for us. Tell us about your event and we will advance the room with your coordinator.
 ### Dallas
 The Adolphus Sound Wireless mics Projection
@@ -7882,6 +7882,7 @@ Shady Oaks Country Club Westworth Village Sound Stage lighting Fog and haze
 Social Oak Trophy Club DJ
 Southfork Ranch Parker Sound Projection DJ
 The Space on West Main Allen Projection Live stream
+SpringHill Suites Willow Park Projection TVs
 The Springs Event Venue, Alvarado Alvarado Clouds
 The Springs Event Venue, Anna Anna DJ Sound Clouds
 The Springs Event Venue, Rockwall Manor Terrell Clouds DJ Lasers
@@ -10646,6 +10647,35 @@ At Dallas Event Audio, we help clients across Dallas-Fort Worth create events th
 We provide professional sound, wireless microphones, TVs and projectors, uplighting, livestream-ready setups, and turnkey AV production for corporate events , weddings, private parties, fundraisers, and more.
 Keep reading: renting DJ equipment for a private party in Dallas , hiring a DJ who provides their own equipment and selecting a DJ for your event . For the service itself, see our event lighting page.
 Dallas Event Audio runs sound, lighting, video and special effects across Dallas-Fort Worth, delivered, set up, tested and picked up by our own crew. Read more from the blog or tell us about your event .
+## Tell us what you’re planning and we’ll tell you what it takes.
+Your date, your venue and what the room has to do. That is enough for us to give you a straight answer.
+Get a quote
+817-210-7957
+Tell us about your event and you'll hear back from us today, with a straightforward quote within 24 hours.
+
+---
+
+Page: TV and Projector Rental for a Corporate Demo in Willow Park
+URL: https://www.dallaseventaudio.com/post/tv-projector-rental-corporate-demo-willow-park
+Summary: Two 65 inch TVs, an ALR screen and an ultra short throw projector on wireless HDMI for a corporate dashboard demo at SpringHill Suites in Willow Park.
+
+Home / Blog / TV and Projector Rental for a Corporate Demo in Willow Park
+# TV and projector rental for a corporate demo in Willow Park.
+Two 65 inch TVs, an ambient light rejecting screen and an ultra short throw projector, all fed from one laptop over wireless HDMI at SpringHill Suites Willow Park.
+By Steve , Dallas Event Audio · Corporate events · Published December 8, 2026
+A corporate client booked a meeting room at SpringHill Suites in Willow Park, just west of Fort Worth, to demo data dashboards using Claude, the AI assistant. The room was set classroom style, with rows of tables facing the front. Dashboards are full of small numbers and fine chart lines, so the job was a picture every seat could read: a big screen at the front, two more displays down the sides and one laptop feeding all three.
+## An ALR screen and an ultra short throw projector at the front
+At the front of the room we set our ultra short throw projector and ambient light rejecting screen . The projector sits close to the base of the screen and throws upward, and the screen surface favors that light over the light coming down from the ceiling. With the room’s ceiling lights on, the way a working session wants them, the image kept its contrast.
+We wrote more about ambient light rejecting projector screens and the rooms they suit, and the same screen carried a product launch keynote in a daylit museum hangar .
+## Two 65 inch TVs for the rows farther back
+Partway down the room we put a 65 inch TV on a stand at each side wall, turned in toward the tables. Anyone seated in the back half reads the same dashboard from a few feet away. The 65 inch is the largest screen in our TV rental inventory, and a pair of them covers the far rows of a room this size.
+## One laptop, three displays, over wireless HDMI
+The presenter’s laptop sent its picture to the projector and both TVs over wireless HDMI, so all three displays showed the same screen at the same moment. The presenter can set up at any table in the room and stay close to the audience. The photo above is from our test before the session, with the laptop’s desktop up on the screen and both TVs.
+## Corporate event AV in Willow Park and west of Fort Worth
+Willow Park is inside our delivery area, along with Aledo, Weatherford and the rest of the west side of Fort Worth . Our crew delivered the screen, the projector, the TVs and the stands, set them up, tested them with the laptop and picked everything up after the session. SpringHill Suites in Willow Park is now one of the venues we’ve worked . The same setup suits trainings, sales meetings and software demos in hotel meeting rooms across Dallas-Fort Worth, and it is part of the work on our corporate event AV page.
+Planning a demo, a training or a presentation in a hotel meeting room? Tell us the room and the headcount and we’ll send you a straightforward quote within 24 hours. Contact us
+Keep reading: renting a projector for a business presentation in Dallas , AV for corporate training sessions and how to choose an AV company for a conference or gala . For the services themselves, see our TV rental and projector and screen rental pages.
+Dallas Event Audio runs sound, lighting, video and special effects across Dallas-Fort Worth. Every booking is delivered, set up, tested and picked up by our own crew. Read more from the blog or tell us about your event .
 ## Tell us what you’re planning and we’ll tell you what it takes.
 Your date, your venue and what the room has to do. That is enough for us to give you a straight answer.
 Get a quote

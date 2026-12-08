@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.dallaseventaudio.com/blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://www.dallaseventaudio.com/venues</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -92,12 +92,12 @@
   </url>
   <url>
     <loc>https://www.dallaseventaudio.com/projector-screen-rental</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.dallaseventaudio.com/tv-rental-dallas</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -228,6 +228,11 @@
   <url>
     <loc>https://www.dallaseventaudio.com/post/private-jewelry-event-bvlgari-highland-park-village</loc>
     <lastmod>2026-11-17</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.dallaseventaudio.com/post/tv-projector-rental-corporate-demo-willow-park</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

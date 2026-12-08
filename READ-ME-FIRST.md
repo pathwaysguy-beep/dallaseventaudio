@@ -49,6 +49,18 @@ schema, sitemap, _pages.json, llms files and the search index all carry it.
 Bundle 152 was an earlier build of this post that was never pushed; 153
 replaces it.
 
+Bundle 156 (8 December 2026): new gig post,
+/post/tv-projector-rental-corporate-demo-willow-park: two 65 inch TVs, the
+ALR screen and the ultra short throw projector on wireless HDMI for a
+corporate dashboard demo at SpringHill Suites in Willow Park (venue named by
+Steve, client unnamed). One 16:9 photo in images/blog, kept wide so both TVs
+stay in frame. /tv-rental-dallas and /projector-screen-rental each link to it
+from their prose. /venues gains SpringHill Suites (Willow Park), 326 venues.
+Blog index card and schema, sitemap, _pages.json, llms files and the search
+index all carry it. Built against 598f7c7 (bundle 154)
+while bundle 155 was built and unpushed in another chat; the two share files,
+so whichever is applied second has to be rebuilt.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
