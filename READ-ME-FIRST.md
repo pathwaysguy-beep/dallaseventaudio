@@ -1572,3 +1572,43 @@ SEO diff passes on all 59.
 - Bing notes: claude/bing-webmaster-2026-12-07.md and its part 2 in the
   project. Bing's robots.txt tester reports the Content-Signal lines as
   errors; that is the tester, and nothing is blocked. Leave them.
+
+
+## Palette dock retired, contact form on phones, card quote links (bundle 157, 8 December 2026; first built as 155 on 7 December, never pushed, rebuilt after bundle 156)
+
+- Palette dock retired, Steve's call, 7 December. This replaces the 22 October
+  and 21 November "the dock stays" calls. On an iPhone the dock sat over the
+  left side of the contact form and took taps meant for the form, and GA4
+  showed about 5 opens and 3 changes in roughly 980 sessions (18 November to
+  7 December). The site is locked to the default Signal Chain colors.
+  `tools/sync_chrome.py` no longer injects `tools/chrome/palette.html` and now
+  asserts that no page carries the dock. `palette_js.html` keeps its name,
+  clears a saved `dea-palette` choice so returning visitors see the default,
+  and still holds scroll reveal and the button burst. The amber and night
+  color sets stay in each page's styles, unused. To bring the dock back:
+  restore the PALETTE lines in sync_chrome.py, the dock rules in chrome.css
+  and the dock script from git history before this bundle.
+- GA4 events palette_open and palette_change stop. The "palette" custom
+  dimension can stay registered.
+- /contact, phones only: one line at the top of the form, "Prefer to talk?
+  Call or text 817-210-7957." (link_section form-talk in GA4). The Ask button
+  is hidden while the form is on screen (body class form-on, set by an
+  IntersectionObserver in the page's own script) and returns above and below
+  the form.
+- Card quote links, a pilot on /rent-sound-equipment/cdj-rental-dallas (six
+  gear cards, eight room cards) and /projector-screen-rental (four size
+  cards). Clarity kept showing taps on these cards with nothing behind them.
+  Each card has one link, class q-link, stretched over the whole card, with
+  the item in data-item. On a phone (coarse pointer, 700 px or narrower) the
+  page script turns it into a text to 817-210-7957 with the item written in.
+  Anywhere else it goes to /contact#quote-form, and the item is kept in
+  sessionStorage (key dea-quote-item, 30 minutes) so /contact names it above
+  the form; the HoneyBook form is another site's frame and cannot be
+  prefilled. GA4 and Clarity get card_quote_tap (item, method sms or form);
+  phone taps also count as text_tap through the shared analytics. Without
+  JavaScript the link is a plain link to the quote form.
+- The four stat tiles on the CDJ page are now plain figures with a rule on the
+  left. As boxed tiles they read as buttons.
+- Judge the pilot in Clarity and GA4 after two weeks (card_quote_tap count,
+  dead clicks on the two pages) before rolling the links out to the TV and
+  fog pages.

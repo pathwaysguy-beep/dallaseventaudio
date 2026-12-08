@@ -795,57 +795,6 @@ html{ scroll-behavior:auto; }
 </script>
 <!-- chrome-sync:css -->
 <style>
-#paletteBar{
-    position:fixed; left:20px; bottom:22px; z-index:200;
-    display:flex; flex-direction:column; align-items:flex-start;
-    font-family:var(--font-body);
-  }
-#paletteBar .pal-toggle{
-    display:flex; align-items:center; gap:9px;
-    padding:11px 17px; border-radius:100px;
-    border:1px solid var(--card-border); background:rgba(8,9,10,.82);
-    -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
-    color:var(--ink); font-family:var(--font-body); font-size:0.85rem; font-weight:600;
-    cursor:pointer; transition:border-color .2s, background .2s;
-  }
-#paletteBar .pal-toggle:hover{ border-color:var(--a1); background:rgba(8,9,10,.94); }
-#paletteBar .pal-toggle .dots{ display:flex; gap:3px; }
-#paletteBar .pal-toggle .dots i{ width:8px; height:8px; border-radius:50%; display:block; }
-#paletteBar .pal-opts{
-    display:none; flex-direction:column; gap:4px; margin-bottom:10px;
-    padding:10px; border-radius:16px; min-width:222px;
-    border:1px solid var(--card-border); background:rgba(8,9,10,.94);
-    -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
-    box-shadow:0 20px 50px -18px rgba(0,0,0,.9);
-  }
-#paletteBar.open .pal-opts{ display:flex; }
-#paletteBar .pal-opts .pal-head{
-    font-family:var(--font-display); font-weight:900; font-size:0.6rem;
-    letter-spacing:.16em; text-transform:uppercase; color:var(--dim);
-    padding:4px 10px 8px;
-  }
-#paletteBar .pal-opts button{
-    display:flex; align-items:center; gap:10px; text-align:left; width:100%;
-    padding:9px 11px; border-radius:11px; border:1px solid transparent;
-    background:transparent; color:var(--ink);
-    font-family:var(--font-body); font-size:0.87rem; font-weight:500;
-    cursor:pointer; transition:.18s;
-  }
-#paletteBar .pal-opts button:hover{ background:rgba(255,255,255,.06); }
-#paletteBar .pal-opts button.active{ border-color:var(--a1); background:rgba(255,255,255,.05); font-weight:700; }
-#paletteBar .pal-opts button i{
-    width:22px; height:11px; border-radius:100px; flex:0 0 auto;
-    box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);
-  }
-#paletteBar .sw-signal{ background:linear-gradient(90deg,#31ff6e,#fff21c 55%,#ff1f3d); }
-#paletteBar .sw-amber { background:linear-gradient(90deg,#e8b75c,#ffdfa0); }
-#paletteBar .sw-night { background:linear-gradient(90deg,#2f6fff,#8b5cf6 65%,#ffb020); }
-@media(max-width:520px){
-  #paletteBar{ left:14px; bottom:16px; }
-  #paletteBar .pal-toggle{ padding:9px 13px; font-size:0.8rem; }
-  #paletteBar .pal-toggle .label{ display:none; }
-  #paletteBar .pal-opts{ min-width:198px; }
-}
 header{
     position:sticky; top:0; z-index:100;
     background:rgba(5,6,5,.7); backdrop-filter:blur(14px);
@@ -1145,8 +1094,7 @@ body.calm #chatPanel{ display:none; }
 /* Phone action bar (bundle 141: on every page except those in NO_MBAR in
    tools/sync_chrome.py; bundle 117 first put it on the seven ad landing pages).
    Phones only. After about one screen of scroll a bar with Call, Text and
-   Get a Quote slides up, and the palette dock and the concierge button lift
-   above it. Its id is mbar so GA4 records taps with link_section mbar. */
+   Get a Quote slides up, and the concierge button lifts above it. Its id is mbar so GA4 records taps with link_section mbar. */
 .mbar{display:none}
 @media (max-width:620px){
   .mbar{position:fixed;left:0;right:0;bottom:0;z-index:150;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;
@@ -1158,7 +1106,6 @@ body.calm #chatPanel{ display:none; }
     font-size:.95rem;text-decoration:none;color:var(--ink);border:1px solid color-mix(in srgb,var(--a1) 55%,var(--card-border));
     background:color-mix(in srgb,var(--a1) 10%,var(--bg-2))}
   .mbar a.q{color:#08090a;border:0;background:linear-gradient(90deg,#31ff6e,#fff21c 55%,#ff1f3d)}
-  body.mbar-on #paletteBar{bottom:84px}
   body.mbar-on #chatBubble{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
   body.mbar-on footer{padding-bottom:84px}
 }
@@ -1175,14 +1122,13 @@ body.calm #chatPanel{ display:none; }
    under it. A desktop test on 6 Nov 2026 measured taps at about 110 ms with
    the blur and 30 to 80 ms without it; phones run 3 to 5 times slower, which
    matches the 450 ms Clarity reported. On phones the panels keep their dark
-   see-through backgrounds without the blur. The header, the palette toggle
+   see-through backgrounds without the blur. The header
    and the phone action bar (.mbar) go solid: at 94% the page text scrolling under them still read
    through in the QA screenshots, which looked like a glitch. Desktop keeps
    the glass. This sheet is appended last on every page, so this rule wins. */
 @media (max-width:700px){
   *, *::before, *::after{ -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
   header{ background:#050605; }
-  #paletteBar .pal-toggle{ background:#08090a; }
   body .mbar{ background:#08090a; }
 }
 /* Header search bar (bundle 120).
@@ -1303,19 +1249,6 @@ body.srch-locked{ overflow:hidden; }
 </style>
 </head>
 <body>
-
-  <div id="paletteBar">
-    <div class="pal-opts" id="palOpts" role="group" aria-label="Color palette">
-      <div class="pal-head">Color palette</div>
-      <button type="button" data-p="signal" class="active" aria-pressed="true"><i class="sw-signal"></i>Signal Chain</button>
-      <button type="button" data-p="amber" aria-pressed="false"><i class="sw-amber"></i>Stage Black &amp; Amber</button>
-      <button type="button" data-p="night" aria-pressed="false"><i class="sw-night"></i>DFW Night Rig</button>
-    </div>
-    <button type="button" class="pal-toggle" id="palToggle" aria-label="Color palette" aria-expanded="false" aria-controls="palOpts">
-      <span class="dots"><i style="background:#31ff6e"></i><i style="background:#fff21c"></i><i style="background:#ff1f3d"></i></span>
-      <span class="label">Palette</span>
-    </button>
-  </div>
 
   <header>
     <nav>
@@ -1619,58 +1552,12 @@ body.srch-locked{ overflow:hidden; }
 </div>
 <!-- chrome-sync:js -->
 <script>
-  // Palette dock, bottom left
-  (function(){
-    const dock = document.getElementById('paletteBar');
-    const toggle = document.getElementById('palToggle');
-    const opts = Array.prototype.slice.call(document.querySelectorAll('#palOpts button'));
-    if(!dock || !toggle) return;
-
-    function store(v){ try{ window.localStorage.setItem('dea-palette', v); }catch(e){} }
-    function recall(){ try{ return window.localStorage.getItem('dea-palette'); }catch(e){ return null; } }
-
-    function apply(p){
-      document.documentElement.setAttribute('data-palette', p);
-      opts.forEach(b=>{
-        const on = b.dataset.p === p;
-        b.classList.toggle('active', on);
-        b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-    }
-
-    const saved = recall();
-    if(saved && opts.some(b=>b.dataset.p === saved)) apply(saved);
-
-    function open(state){
-      dock.classList.toggle('open', state);
-      toggle.setAttribute('aria-expanded', state ? 'true' : 'false');
-    }
-    /* Usage tracking, added 22 October 2026: the dock stays on the site as a
-       playful extra, so record how often visitors open it and which palette
-       they pick. GA4 gets palette_open and palette_change (with the palette
-       name and page), and Clarity gets the same two names as custom events so
-       its recordings can be filtered to people who played with it. Both calls
-       are guarded, because gtag only transports on production and clarity
-       only exists there. */
-    function track(name, params){
-      try{ if(typeof window.gtag === 'function') window.gtag('event', name, params); }catch(e){}
-      try{ if(typeof window.clarity === 'function') window.clarity('event', name); }catch(e){}
-    }
-    toggle.addEventListener('click', e=>{
-      e.stopPropagation();
-      const opening = !dock.classList.contains('open');
-      open(opening);
-      if(opening) track('palette_open', { page_path: location.pathname });
-    });
-    opts.forEach(b=>{
-      b.addEventListener('click', ()=>{
-        apply(b.dataset.p); store(b.dataset.p); open(false);
-        track('palette_change', { palette: b.dataset.p, page_path: location.pathname });
-      });
-    });
-    document.addEventListener('click', e=>{ if(!dock.contains(e.target)) open(false); });
-    document.addEventListener('keydown', e=>{ if(e.key === 'Escape') open(false); });
-  })();
+  // Palette dock retired (bundle 157). The site is locked to the default
+  // Signal Chain colors: a choice saved by the old dock is cleared, so a
+  // returning visitor sees the default again. The other two color sets stay
+  // in each page's styles, unused. The key name dea-palette is also how
+  // tools/sync_chrome.py recognizes this script on a re-run.
+  try{ window.localStorage.removeItem('dea-palette'); }catch(e){}
 
   // Scroll reveal
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){

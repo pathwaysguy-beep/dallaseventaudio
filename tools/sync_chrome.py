@@ -35,7 +35,9 @@ SRC  = os.path.join(HERE, 'chrome')
 
 HEADER  = io.open(SRC + '/header.html',       encoding='utf-8').read().rstrip()
 DRAWER  = io.open(SRC + '/drawer.html',       encoding='utf-8').read().rstrip()
-PALETTE = io.open(SRC + '/palette.html',      encoding='utf-8').read().rstrip()
+# palette.html (the bottom-left palette dock) is no longer injected: the dock
+# was retired in bundle 157 and the site is locked to the default colors. The
+# fragment stays in tools/chrome/ so the dock can be restored.
 CSS     = io.open(SRC + '/chrome.css',        encoding='utf-8').read().rstrip()
 PALJS   = io.open(SRC + '/palette_js.html',   encoding='utf-8').read().rstrip()
 NAVJS   = io.open(SRC + '/navdrawer_js.html', encoding='utf-8').read().rstrip()
@@ -238,6 +240,7 @@ def sync(path, write=True):
     s, rep['old_mbar']    = drop_element(s, r'<nav class="mbar"', 'nav')
     s, rep['old_js']      = drop_scripts(
         s, ['navBurger', 'paletteBar', "getElementById('palToggle')",
+            "removeItem('dea-palette')",
             'dea-chat-v1', 'mbar-on'])
     # the page's own copy of the tag: the loader and the config block only.
     # Never the per-page conversion events, which contain gtag('event', ...)
@@ -276,7 +279,7 @@ def sync(path, write=True):
     assert '</head>' in s and '</body>' in s, path
     s = s.replace('</head>', FONT_BLOCK + AN_BLOCK + STYLE_BLOCK + '</head>', 1)
     _, at = body_open(s, path)
-    s = s[:at] + '\n\n  ' + PALETTE + '\n\n  ' + HEADER + '\n\n  ' + DRAWER + '\n' + s[at:]
+    s = s[:at] + '\n\n  ' + HEADER + '\n\n  ' + DRAWER + '\n' + s[at:]
     # The widget goes last in the body, after the footer, because it is a
     # floating overlay: last in source order means nothing later can sit on
     # top of it, and a screen reader reaches it after the page content.
@@ -287,8 +290,8 @@ def sync(path, write=True):
     for tok, want in [(MARK_AN, 1), ('G-5SVH2Y4BDS', 1), ('AW-966108887', 1),
                       ('googletagmanager.com/gtag/js', 1),
                       ('id="navBurger"', 1), ('id="navDrawer"', 1),
-                      ('id="paletteBar"', 1), ('<header>', 1), ('</header>', 1),
-                      ('class="pal-toggle"', 1), (MARK_CSS, 1), (MARK_JS, 1),
+                      ('id="paletteBar"', 0), ('<header>', 1), ('</header>', 1),
+                      ('class="pal-toggle"', 0), (MARK_CSS, 1), (MARK_JS, 1),
                       ('id="chatBubble"', 1), ('id="chatPanel"', 1),
                       ('dea-chat-v1', 1),
                       ('id="mbar"', 1 if has_mbar else 0),

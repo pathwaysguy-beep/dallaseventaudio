@@ -12,8 +12,8 @@ serves these files as they are. These are the scripts you run *before* a commit.
 
 ## sync_chrome.py
 
-Brings all 40 pages up to the current shared chrome: header, mobile drawer, and
-the bottom-left palette dock.
+Brings all 40 pages up to the current shared chrome: header and mobile drawer.
+(The bottom-left palette dock was retired in bundle 157, 8 December 2026.)
 
 ```
 python tools/sync_chrome.py            # sync every page
@@ -58,9 +58,9 @@ The canonical shared chrome. These six files are the source of truth.
 |---|---|
 | `header.html` | desktop header and dropdown nav |
 | `drawer.html` | mobile nav drawer |
-| `palette.html` | bottom-left palette dock |
+| `palette.html` | the retired palette dock, kept so it can be restored; no longer injected |
 | `chrome.css` | all CSS for the three above |
-| `palette_js.html` | palette dock behaviour, remembers the choice per visitor |
+| `palette_js.html` | clears a palette saved by the retired dock, then scroll reveal and the button burst |
 | `navdrawer_js.html` | drawer open/close, Escape, dropdown keyboard support |
 
 Recovered from `rent-uplighting/index.html` on 23 Aug 2026 and verified: running

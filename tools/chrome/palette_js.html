@@ -1,56 +1,10 @@
 <script>
-  // Palette dock, bottom left
-  (function(){
-    const dock = document.getElementById('paletteBar');
-    const toggle = document.getElementById('palToggle');
-    const opts = Array.prototype.slice.call(document.querySelectorAll('#palOpts button'));
-    if(!dock || !toggle) return;
-
-    function store(v){ try{ window.localStorage.setItem('dea-palette', v); }catch(e){} }
-    function recall(){ try{ return window.localStorage.getItem('dea-palette'); }catch(e){ return null; } }
-
-    function apply(p){
-      document.documentElement.setAttribute('data-palette', p);
-      opts.forEach(b=>{
-        const on = b.dataset.p === p;
-        b.classList.toggle('active', on);
-        b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-    }
-
-    const saved = recall();
-    if(saved && opts.some(b=>b.dataset.p === saved)) apply(saved);
-
-    function open(state){
-      dock.classList.toggle('open', state);
-      toggle.setAttribute('aria-expanded', state ? 'true' : 'false');
-    }
-    /* Usage tracking, added 22 October 2026: the dock stays on the site as a
-       playful extra, so record how often visitors open it and which palette
-       they pick. GA4 gets palette_open and palette_change (with the palette
-       name and page), and Clarity gets the same two names as custom events so
-       its recordings can be filtered to people who played with it. Both calls
-       are guarded, because gtag only transports on production and clarity
-       only exists there. */
-    function track(name, params){
-      try{ if(typeof window.gtag === 'function') window.gtag('event', name, params); }catch(e){}
-      try{ if(typeof window.clarity === 'function') window.clarity('event', name); }catch(e){}
-    }
-    toggle.addEventListener('click', e=>{
-      e.stopPropagation();
-      const opening = !dock.classList.contains('open');
-      open(opening);
-      if(opening) track('palette_open', { page_path: location.pathname });
-    });
-    opts.forEach(b=>{
-      b.addEventListener('click', ()=>{
-        apply(b.dataset.p); store(b.dataset.p); open(false);
-        track('palette_change', { palette: b.dataset.p, page_path: location.pathname });
-      });
-    });
-    document.addEventListener('click', e=>{ if(!dock.contains(e.target)) open(false); });
-    document.addEventListener('keydown', e=>{ if(e.key === 'Escape') open(false); });
-  })();
+  // Palette dock retired (bundle 157). The site is locked to the default
+  // Signal Chain colors: a choice saved by the old dock is cleared, so a
+  // returning visitor sees the default again. The other two color sets stay
+  // in each page's styles, unused. The key name dea-palette is also how
+  // tools/sync_chrome.py recognizes this script on a re-run.
+  try{ window.localStorage.removeItem('dea-palette'); }catch(e){}
 
   // Scroll reveal
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
