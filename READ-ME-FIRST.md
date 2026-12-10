@@ -1612,3 +1612,44 @@ SEO diff passes on all 59.
 - Judge the pilot in Clarity and GA4 after two weeks (card_quote_tap count,
   dead clicks on the two pages) before rolling the links out to the TV and
   fog pages.
+
+## Phone type floor and lighter secondary text (bundle 158, 9 December 2026)
+
+Steve read the home page and /contact on a large iPhone in Chrome and the
+secondary text looked small. Measured in headless Chrome at 440 wide, the hero
+paragraph was 18.4px, but the "Popular rentals" label was 11.5px, stat labels
+14.5px, chips 12.6px, the form note 15.2px and footer text 14.1 to 15.6px.
+
+- One block at the end of `tools/chrome/chrome.css`, synced to all 88 pages.
+  At 700px and under, sentence text that sat below 16px is 1rem (116
+  selectors: card paragraphs, captions, notes, chips, venue lists, footer
+  text) and uppercase labels that sat below 14px are .875rem (49 selectors:
+  eyebrows, tags, table heads). Breadcrumbs are 1.0625rem, matching what the
+  posts already had. On phones 420px and wider the hero paragraph
+  (`.hero p.sub`) goes from 1.15rem to 1.22rem.
+- Each line repeats the selector of the rule that set the small size on a
+  real page, so it wins by coming last, with the same weight. The lists were
+  built by measuring every text element on every page at 360, 390, 440 and
+  600 wide and finding the rule that won. After the change the same
+  measurement shows no element smaller than before on any page.
+- At 400px and under the six "Popular rentals" buttons on the home page get
+  6px side padding so "Projector & Screen" stays on one line at 390 wide. At
+  375 and 360 the first row runs to two lines.
+- Left at their sizes on purpose: buttons, the header, the phone action bar,
+  the Ask pill, the search and chat panels, the single-letter review marks,
+  star rows, number badges and the DMX mixer demo on /rent-uplighting.
+- Three page-local phone rules where a shared selector would have shrunk
+  something on another page: `.step .n` on /thank-you, `.k` on the 404 page
+  and `.postmeta` on the wedding fog post.
+- The dim text color (`--dim`) on the default colors goes from #b4c5ba to
+  #cdd8d1 at every width, set once in the same block on
+  `html[data-palette="signal"]`. The clouds page (cryo colors) keeps its own
+  dim color, and the unused amber and night sets are untouched.
+- /davidsbridalfrisco is outside the chrome sync and is unchanged.
+- The field labels inside the quote form (Name, Email and so on) belong to
+  the HoneyBook frame and are set in HoneyBook, not in this repo.
+- A new page that adds a new small class needs its selector added to the
+  block. To check, measure the page at 440 wide for text under 16px.
+- Desktop sizes are unchanged. Three pages already overflowed by 16px at 360
+  wide before this bundle (/celebrity-and-luxury-events, /our-story,
+  /what-others-are-saying) and still do.

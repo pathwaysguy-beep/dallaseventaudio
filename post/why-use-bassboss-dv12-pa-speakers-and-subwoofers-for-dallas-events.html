@@ -1249,6 +1249,50 @@ body.calm #chatPanel{ display:none; }
   .srch-d{ white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
 }
 body.srch-locked{ overflow:hidden; }
+
+/* Phone type floor and lighter secondary text (bundle 158, 9 December 2026).
+   At 700px and under, sentence text that sat below 16px is 1rem and uppercase
+   labels that sat below 14px are .875rem. Each selector repeats the page rule
+   that set the small size, so it wins by order. Detail in READ-ME-FIRST.md. */
+html[data-palette="signal"]{ --dim:#cdd8d1; }
+@media (max-width:700px){
+  .addon p, .area-chip, .area-line, .area-note, .assure div, .audio-demo-copy .spec, .award .nm,
+  .award-card .txt, .award-card .txt span, .beamrow figcaption, .blog-card p, .cam .spec, .cam p,
+  .cap-card .best, .card-acts a, .chip, .city p, .client-note, .cloud-card .best, .coldstep p, .compare-src,
+  .contact-item .hint, .cost-factor p, .cv-list li span, .def p, .dj-card .best, .dj-card .spec,
+  .event-chip .go, .event-chip p, .filmcap .attr, .flow-step p, .foot-bottom, .foot-grid .col a,
+  .foot-grid .col p, .foot-proof .fp, .form-note, .form-talk, .frame figcaption, .fs-card .best, .fx-card p,
+  .fx-credit, .fx-shots figcaption, .gear-card p, .gear-line, .gear-strip figcaption, .gshot figcaption,
+  .hero-call-m, .hero-pick a, .hero-shot figcaption, .job-figs figcaption, .jump, .kit-card .best,
+  .laserclip figcaption, .lite-card .best, .loadbar .lbl, .mic-card .best, .mx-note p, .next p, .node p,
+  .owner-note .sig, .pair-card a.go, .pair-card p, .path-note, .post-card p, .post-demo .spec,
+  .post-fig figcaption, .post-foot, .proof-meta .cnt, .proof-note, .pull .who, .pull span, .quote-src,
+  .quote-src .nm, .rail-hint, .reach-card .val-email, .reach-card.reach-call .val,
+  .reach-card.reach-text .val, .review-card .who, .room .spec, .section-head .spec, .service-card .learn,
+  .service-card p, .shot figcaption, .shot-note, .side-card p, .slide .cap, .slide .read, .slide figcaption,
+  .spec, .spec-table, .split-vis .vis-note, .split-vis figcaption, .stat .lbl, .step p,
+  .sub-gallery figcaption, .svc-card .best, .text-gear-m, .tier-best, .tier-cap, .tier-list li,
+  .trust-card p, .trust-item .label, .unit p, .vcard p, .venue-cols li, .venue-note, .vfilter button,
+  .vid figcaption, .vidfig figcaption, .vlist .vcity, .vlist li, .vtags .vtag, .vtools .vcount, .wtile .cap,
+  .yt .yt-cap, .yt-note{ font-size:1rem; }
+  .audio-demo-copy .spec span, .award-badge, .blog-card .d, .cap-card .best em, .cap-card .tag,
+  .client-rowhead, .cloud-card .best em, .cloud-card .tag, .compliance-badge, .contact-item .lab,
+  .cost-factor h3 span, .dj-card .best em, .dj-card .spec span, .dj-card .tag, .filmcap .kicker,
+  .flow-step .n, .fs-card .best em, .fs-card .tag, .gear-card .gn, .hero-pick .hp-label, .kit-card .best em,
+  .kit-card .tag, .lite-card .best em, .lite-card .tag, .loadbar h3 span, .mic-card .best em, .mic-card .tag,
+  .node .step, .open-badge, .post-card .k, .post-demo .spec span, .pull .attr, .reach-card .lbl,
+  .room .spec span, .room h3 span, .section-head .spec span, .slide .tag, .spec span, .spec-table thead th,
+  .split-copy .spec span, .svc-card .best em, .svc-card .tag, .tag-live, .unit h3 span, .venue-cols h3,
+  .vid .vtag, .vidfig .vtag, .vlabel, section.hero .eyebrow{ font-size:.875rem; }
+  .split-copy .spec{ font-size:1.04rem; }
+  .breadcrumb{ font-size:1.0625rem; }
+}
+@media (min-width:420px) and (max-width:700px){
+  .hero p.sub{ font-size:1.22rem; }
+}
+@media (max-width:400px){
+  .hero-pick a{ padding-left:6px; padding-right:6px; }
+}
 </style>
 </head>
 <body>
