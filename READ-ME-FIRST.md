@@ -1653,3 +1653,20 @@ paragraph was 18.4px, but the "Popular rentals" label was 11.5px, stat labels
 - Desktop sizes are unchanged. Three pages already overflowed by 16px at 360
   wide before this bundle (/celebrity-and-luxury-events, /our-story,
   /what-others-are-saying) and still do.
+
+## Scroll reveal on tall blocks (bundle 159, 11 December 2026)
+
+Steve saw a long blank stretch on /venues on his phone. The scroll reveal in
+`tools/chrome/palette_js.html` waited until 15% of a `data-reveal` block was
+on screen. The Dallas group (about 6,080px tall at 390 wide) and the Across
+North Texas group (about 6,630px) need more than 900px showing to reach 15%,
+which is taller than a phone screen, so they stayed at opacity 0 for good.
+Desktop was fine because the groups are shorter in columns.
+
+- The observer now fires as soon as a block's top edge is 60px inside the
+  screen (`threshold:0`, `rootMargin:'0px 0px -60px 0px'`), so height no
+  longer matters. Synced to all 88 pages.
+- A block taller than about six screens with `data-reveal` was the only way
+  to hit this; no other page had one at phone or desktop sizes.
+- /davidsbridalfrisco is outside the chrome sync; check its own reveal script
+  if it ever gets a long block.
