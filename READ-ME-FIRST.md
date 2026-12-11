@@ -61,6 +61,19 @@ index all carry it. Built against 598f7c7 (bundle 154)
 while bundle 155 was built and unpushed in another chat; the two share files,
 so whichever is applied second has to be rebuilt.
 
+Bundle 160 (11 December 2026): /venues gains 14 venues from booked, paid,
+past HoneyBook jobs dated 11 October to 10 December 2026, 326 to 340. Dallas:
+Deep Ellum Art Co., The Gaston, Griffin Street Studio, Hotel Swexan, Prada at
+NorthPark Center, The Stoneleigh, Yardbird. Fort Worth: Area 51 Event Center,
+Cooper's Old Time Pit Bar-B-Que, Palmwood Events, The Rail. Frisco: Jam Box
+Events & Fitness Lounge. Plano: Serendipity Labs Legacy West. Across North
+Texas: Aristide Mansfield. Event types come from the HoneyBook project type.
+Service tags only where line items could be read (five newer-format
+proposals, plus uplighting at The Stoneleigh); the nine older-format
+proposals carry no tags. Left off by the venue rules: homes, schools, a
+hospital, client offices and jobs with only a street address on record.
+llms-full.txt rebuilt; sitemap lastmod for /venues bumped.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,

@@ -7579,7 +7579,7 @@ CO2
 Live streaming
 TVs
 Search venues or cities
-326 venues
+340 venues
 That venue would be a new one for us. Tell us about your event and we will advance the room with your coordinator.
 ### Dallas
 The Adolphus Sound Wireless mics Projection
@@ -7602,6 +7602,7 @@ The Dallas Entrepreneur Center at RedBird Sound Wireless mics
 Dallas Market Center Sound
 Dallas Petroleum Club DJ
 DEC on Dragon DJ Sound Wireless mics
+Deep Ellum Art Co. DJ
 DoubleTree by Hilton Dallas Campbell Centre Sound Wireless mics
 DoubleTree by Hilton Dallas Near the Galleria Sound Wireless mics
 Dress Up Event Hall
@@ -7613,14 +7614,17 @@ The Filter Building Sound DJ Wireless mics
 Four Corners Brewing Company Sound Wireless mics
 Frontiers of Flight Museum Sound Uplighting Projection
 Gallery DeFi Sound Wireless mics
+The Gaston Sound Wireless mics
 Gilley's Dallas Sound DJ Wireless mics
 Green Elephant Sound Stage lighting Lasers
+Griffin Street Studio Sound Wireless mics Projection
 The Hall of State DJ Sound Wireless mics
 The Hall on Dragon Sound Wireless mics Stage lighting
 The Henry Sound Wireless mics
 Hilton Anatole
 Hilton Dallas Lincoln Centre DJ Uplighting
 Hotel Crescent Court Sound DJ Wireless mics
+Hotel Swexan
 Hotel ZaZa Dallas Uptown DJ
 House of Jones DJ
 Howell and Dragon Sound Wireless mics Stage lighting
@@ -7661,6 +7665,7 @@ Park City Club Sound Wireless mics
 Park House Sound Wireless mics
 Perkins Chapel Sound Uplighting
 Perot Museum of Nature and Science DJ Sound Uplighting
+Prada at NorthPark Center
 Rainbow Vomit Sound DJ Uplighting
 Renaissance Dallas Hotel
 River Pig Saloon DJ TVs
@@ -7672,6 +7677,7 @@ SANDAGA 813
 Sheraton Dallas Hotel DJ Sound Wireless mics
 Sky Blu Rooftop Bar Stage lighting
 Skyline Ranch & Event Center Sound DJ Wireless mics
+The Stoneleigh Uplighting
 Texas Discovery Gardens Sound Wireless mics Uplighting
 Texas Theatre Stage lighting
 Trinity Forest Golf Club Sound Wireless mics
@@ -7685,14 +7691,17 @@ The Westin Dallas Park Central Sound Wireless mics Clouds
 The Whiskey Spot Sound Uplighting Wireless mics
 Winfrey Point Sound Wireless mics Projection
 Y.O. Ranch Steakhouse Sound Wireless mics
+Yardbird Sound Wireless mics
 Zuri Event Center Clouds
 ### Fort Worth
 Amon Carter Center at Lena Pope
+Area 51 Event Center
 The Ashton Depot Sound Wireless mics DJ
 Bowie House Uplighting Stage lighting
 C.R. Smith Museum Sound Wireless mics Projection
 City Club of Fort Worth Uplighting Clouds
 Colonial Country Club Uplighting Stage lighting Clouds
+Cooper's Old Time Pit Bar-B-Que
 The Crescent Hotel DJ Sound
 Dalmore Event Venue Clouds CO2
 Del Frisco's Double Eagle Steakhouse Live stream TVs
@@ -7710,8 +7719,10 @@ Marriott DFW Airport South Sound Projection Live stream
 Marty Leonard Community Chapel DJ
 Omni Fort Worth Hotel Sound Wireless mics Projection
 The Paddock at Champions Circle Clouds
+Palmwood Events
 Panther Island Brewing
 Radisson Hotel Fort Worth North Fossil Creek Live stream
+The Rail
 Ridglea Country Club Sound DJ Wireless mics
 Ridglea Theater CO2
 River Ranch Stockyards
@@ -7764,6 +7775,7 @@ Italian Village Uplighting Projection
 Red Tail Pavilion Sound DJ Wireless mics
 Reflections Venue and Gardens DJ Sound Clouds
 Renaissance Dallas at Plano Legacy West Hotel Wireless mics Sound Clouds
+Serendipity Labs Legacy West
 Sixty Vines TVs
 Union Bear Brewing Co. Sound
 ### Aubrey
@@ -7778,6 +7790,7 @@ The Springs Event Venue, Aubrey Lasers Clouds CO2
 ### Frisco
 HALL Park Hotel Sound Wireless mics Projection
 Hyatt Regency Frisco
+Jam Box Events & Fitness Lounge
 Magnolia Terrace DJ Wireless mics
 Omni Frisco Hotel Stage lighting
 Roughriders Stadium DJ
@@ -7820,6 +7833,7 @@ Anchors Event Center Mansfield Uplighting Stage lighting
 Apricus Venue Corinth Sound Uplighting
 Aristide Colleyville Colleyville Uplighting Stage lighting Clouds
 Aristide Flower Mound Flower Mound Clouds CO2
+Aristide Mansfield Mansfield
 Arrowwood Weddings + Events Palmer DJ
 Ashton Gardens Corinth Corinth Uplighting Stage lighting
 Azle Deer Cove Azle
