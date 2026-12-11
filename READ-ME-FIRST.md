@@ -74,6 +74,19 @@ proposals carry no tags. Left off by the venue rules: homes, schools, a
 hospital, client offices and jobs with only a street address on record.
 llms-full.txt rebuilt; sitemap lastmod for /venues bumped.
 
+Bundle 161 (11 December 2026): /venues gains 7 more, 340 to 347, all from
+booked, paid, past jobs in the same window. Four had only a street address in
+HoneyBook and were named from Google Maps on Steve's ask: Lowe's Home
+Improvement (1710 Chalk Hill Rd, Dallas), The 4 Eleven (411 S Main St, Fort
+Worth), Ten10 Events (1010 N Collins St, Arlington) and Rekt Lounge (1431 Hwy
+67 Ste 200, Cedar Hill). Three were added on Steve's OK although the venue
+rules leave schools and hospitals off: James Martin High School and
+Shackelford Junior High School (Arlington, tagged school) and Baylor Scott &
+White Medical Center (Frisco). His OK covered these three by name; ask before
+adding other schools, hospitals or client offices. 1111 Wet N Wild Way is The
+Springs in Arlington, already listed. 4925 Greenville Ave is an office tower
+and stays off.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,

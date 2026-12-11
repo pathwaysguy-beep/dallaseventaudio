@@ -7579,7 +7579,7 @@ CO2
 Live streaming
 TVs
 Search venues or cities
-340 venues
+347 venues
 That venue would be a new one for us. Tell us about your event and we will advance the room with your coordinator.
 ### Dallas
 The Adolphus Sound Wireless mics Projection
@@ -7643,6 +7643,7 @@ LOCAL Public Eatery DJ TVs
 Lofty Spaces Sound Uplighting Clouds
 Lorenzo Hotel Sound DJ TVs
 Loro Sound Wireless mics
+Lowe's Home Improvement Sound Wireless mics
 Maggiano's Little Italy NorthPark Sound Wireless mics Stage lighting
 Maguire's Sound Wireless mics TVs
 Margaret Hunt Hill Bridge Sound
@@ -7694,6 +7695,7 @@ Y.O. Ranch Steakhouse Sound Wireless mics
 Yardbird Sound Wireless mics
 Zuri Event Center Clouds
 ### Fort Worth
+The 4 Eleven
 Amon Carter Center at Lena Pope
 Area 51 Event Center
 The Ashton Depot Sound Wireless mics DJ
@@ -7761,11 +7763,14 @@ The Westin Irving Convention Center at Las Colinas DJ Sound Lasers
 AT&T Stadium Sound
 Bowman Springs Park Sound Wireless mics TVs
 J. Gilligan's Bar & Grill
+James Martin High School TVs
 Levitt Pavilion Arlington Sound DJ Wireless mics
 Live! by Loews DJ
 National Medal of Honor Museum Sound Wireless mics
+Shackelford Junior High School Uplighting
 Sheraton Arlington Hotel Sound Wireless mics Clouds
 The Springs Event Venue, Arlington Clouds Sound Uplighting
+Ten10 Events
 Texas Live! DJ
 ### Plano
 Crystal Banquet DJ Wireless mics
@@ -7788,6 +7793,7 @@ Morgan Creek Barn CO2
 Oak + Ivy Venue
 The Springs Event Venue, Aubrey Lasers Clouds CO2
 ### Frisco
+Baylor Scott & White Medical Center
 HALL Park Hotel Sound Wireless mics Projection
 Hyatt Regency Frisco
 Jam Box Events & Fitness Lounge
@@ -7906,6 +7912,7 @@ Paradise Cove at Lake Grapevine Southlake Sound
 The Pearl at Sabine Creek Royse City
 Pennington Field Bedford DJ
 Primrose Hill Wedding and Events Van Alstyne DJ
+Rekt Lounge Cedar Hill Uplighting
 Roadrunner Ranch Ferris Clouds
 Roma Palace Banquet Hall Garland Sound
 Rough Rider Stadium Saginaw Sound Wireless mics
