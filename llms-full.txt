@@ -6193,6 +6193,8 @@ This is the workhorse for hotel ballrooms, banquet rooms, general session rooms,
 Sizing
 ## What size projector screen do you need?
 Audience size sets the screen, and the depth of the room sets it again. The rough guide below is where most Dallas-Fort Worth events land, and we will check it against your floor plan before anything is loaded on the truck.
+The sizing guide as a video, 0:56
+The video loads from YouTube when you press play. Watch on YouTube .
 ### About 50 guests6 to 8 foot screen
 Rig 1 projector · 6 to 8 ft screen · single feed
 Boardrooms, training rooms, small breakouts and rehearsal dinners. At this size the back row is close enough that a modest screen still reads, and the projector matters more than the screen does. If the room has windows we will bring the ultra short throw setup instead, because a 6 foot image in a bright room is the easiest image on this page to lose.

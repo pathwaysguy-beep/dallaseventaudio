@@ -113,6 +113,16 @@ and /venues gains CiboDivino Centro (Dallas), 349 venues.
 Blog index cards and schema, sitemap, _pages.json, llms files and the search
 index carry all three posts.
 
+Bundle 166 (13 December 2026): the projector screen sizing video is on
+/projector-screen-rental. YouTube video LVfiHMzwqco ("What Size Projector Screen
+Do You Need for 50, 100, 150 or 200 Guests?", 56 seconds, HyperFrames motion
+graphics, ElevenLabs voice "Hope", published 13 December) sits at the top of the
+"What size projector screen do you need?" section in the same click-to-load box
+as the speakers post, with a VideoObject schema block. The .yt styles and the
+loader script were copied from that post; the script sits just above the
+chrome-sync js marker, where the chrome sync puts it. Its vertical Short is
+youtube.com/shorts/cJ8Dq1m2k8I and is not embedded.
+
 Bundle 165 (13 December 2026): /rent-follow-spot-light gains two job photos
 under the moments grid, on Steve's ask: the bride in the spot at the wedding
 ceremony and the star gobo on the ceiling at Create Church. Both reuse the

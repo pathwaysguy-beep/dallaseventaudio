@@ -329,6 +329,18 @@ html{ scroll-behavior:auto; }
     .vid-lead{ aspect-ratio:9/16; max-width:460px; margin-left:auto; margin-right:auto; border-radius:14px; }
   }
   @media (prefers-reduced-motion: reduce){ .vid-lead .vid{ display:none; } }
+.yt{ position:relative; aspect-ratio:16/9; border-radius:18px; overflow:hidden; border:1px solid var(--card-border); background:#000; margin-top:20px; }
+.yt button{ all:unset; cursor:pointer; position:absolute; inset:0; display:block; }
+.yt img{ width:100%; height:100%; object-fit:cover; display:block; opacity:.86; transition:opacity .2s; }
+.yt button:hover img, .yt button:focus-visible img{ opacity:1; }
+.yt button:focus-visible{ outline:2px solid var(--a1); outline-offset:-4px; }
+.yt .yt-btn{ position:absolute; left:50%; top:50%; width:76px; height:76px; margin:-38px 0 0 -38px; border-radius:50%; background:color-mix(in srgb, var(--a1) 88%, #000); box-shadow:0 10px 30px -8px rgba(0,0,0,.6); }
+.yt .yt-btn::after{ content:""; position:absolute; left:31px; top:24px; border-style:solid; border-width:14px 0 14px 22px; border-color:transparent transparent transparent #0b0b0b; }
+.yt .yt-cap{ position:absolute; left:16px; bottom:14px; right:16px; font-size:.86rem; color:#fff; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+.yt iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.yt-note{ margin-top:10px; font-size:.84rem; color:var(--dim); }
+.yt-wrap{ max-width:760px; margin:0 0 34px; }
+.yt-wrap .yt{ margin-top:0; }
 </style>
   <title>Projector and Screen Rental Dallas | Dallas Event Audio</title>
   <meta name="description" content="Projector and screen rental in Dallas-Fort Worth. Laser projectors and matched screens delivered, set up and tuned for your room. Request a quote today.">
@@ -869,6 +881,7 @@ a.chip::after{ content:' \2192'; opacity:.55; }
     ]
   }
   </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "What Size Projector Screen Do You Need for 50, 100, 150 or 200 Guests?", "description": "How Dallas Event Audio sizes a projector screen by guest count: 6 to 8 feet for about 50 guests, 8 to 10 feet for 100, 10 to 12 feet for 150, and 12 to 16 feet or two screens for 200 and up, with an ultra short throw projector and a light rejecting screen for rooms that stay lit.", "thumbnailUrl": ["https://i.ytimg.com/vi/LVfiHMzwqco/hqdefault.jpg"], "uploadDate": "2026-12-13T13:57:00-06:00", "duration": "PT56S", "embedUrl": "https://www.youtube.com/embed/LVfiHMzwqco", "contentUrl": "https://www.youtube.com/watch?v=LVfiHMzwqco", "publisher": {"@type": "Organization", "name": "Dallas Event Audio", "url": "https://www.dallaseventaudio.com/"}}</script>
 
 <!-- chrome-sync:fonts -->
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -2026,6 +2039,17 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
         <p class="lede">Audience size sets the screen, and the depth of the room sets it again. The rough guide below is where most Dallas-Fort Worth events land, and we will check it against your floor plan before anything is loaded on the truck.</p>
       </div>
 
+      <div class="yt-wrap" data-reveal>
+        <div class="yt" data-yt="LVfiHMzwqco" data-title="What Size Projector Screen Do You Need for 50, 100, 150 or 200 Guests?">
+          <button type="button" aria-label="Play video: What Size Projector Screen Do You Need for 50, 100, 150 or 200 Guests?">
+            <img src="https://i.ytimg.com/vi/LVfiHMzwqco/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="yt-btn" aria-hidden="true"></span>
+            <span class="yt-cap">The sizing guide as a video, 0:56</span>
+          </button>
+        </div>
+        <p class="yt-note">The video loads from YouTube when you press play. <a href="https://www.youtube.com/watch?v=LVfiHMzwqco" rel="noopener">Watch on YouTube</a>.</p>
+      </div>
+
       <div class="room-list">
         <div class="room" data-reveal>
           <h3>About 50 guests<span>6 to 8 foot screen</span></h3>
@@ -2421,6 +2445,22 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
     });
   })();
   </script>
+
+<script>
+(function(){
+  document.querySelectorAll('.yt[data-yt]').forEach(function(box){
+    var b=box.querySelector('button'); if(!b) return;
+    b.addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+box.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';
+      f.title=box.getAttribute('data-title')||'Video';
+      f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen=true;
+      box.innerHTML=''; box.appendChild(f);
+    });
+  });
+})();
+</script>
 
   <nav class="mbar" id="mbar" aria-label="Call, text or request a quote">
     <a href="tel:8172107957">Call</a>
