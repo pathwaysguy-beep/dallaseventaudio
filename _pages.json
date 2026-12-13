@@ -253,5 +253,20 @@
     "url": "/post/tv-projector-rental-corporate-demo-willow-park",
     "file": "post/tv-projector-rental-corporate-demo-willow-park.html",
     "from": "bundle 156, gig post built from product-launch-keynote-frontiers-of-flight-museum.html"
+  },
+  {
+    "url": "/post/follow-spot-star-gobo-christmas-sermon-create-church",
+    "file": "post/follow-spot-star-gobo-christmas-sermon-create-church.html",
+    "from": "bundle 164, gig post built from product-launch-keynote-frontiers-of-flight-museum.html, video loader from the PalmWood post"
+  },
+  {
+    "url": "/post/low-lying-fog-follow-spot-wedding-ceremony",
+    "file": "post/low-lying-fog-follow-spot-wedding-ceremony.html",
+    "from": "bundle 164, gig post built from product-launch-keynote-frontiers-of-flight-museum.html"
+  },
+  {
+    "url": "/post/tv-rental-founder-video-message-downtown-dallas",
+    "file": "post/tv-rental-founder-video-message-downtown-dallas.html",
+    "from": "bundle 164, gig post built from follow-spot-star-gobo-christmas-sermon-create-church.html"
   }
 ]

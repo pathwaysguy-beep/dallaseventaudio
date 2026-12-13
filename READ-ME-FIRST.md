@@ -87,6 +87,32 @@ adding other schools, hospitals or client offices. 1111 Wet N Wild Way is The
 Springs in Arlington, already listed. 4925 Greenville Ave is an office tower
 and stays off.
 
+Bundle 164 (13 December 2026): three new gig posts, shipped together.
+Bundles 162 and 163 held the first one and the first two and were never
+pushed; 164 replaces both.
+/post/follow-spot-star-gobo-christmas-sermon-create-church: a follow spot with
+a star gobo for a Christmas themed sermon at Create Church in Richardson
+(venue named by Steve; the city was read from a web search because his map
+link could not be opened from the build session). One 16:9 photo and one
+eight second muted clip (videos/, with a poster in images/blog); the post
+carries the lazy video loader copied from the PalmWood post.
+/rent-follow-spot-light (worship card) links to it, and /venues gains Create
+Church (Richardson), 348 venues.
+/post/low-lying-fog-follow-spot-wedding-ceremony: ADJ Entour Ice low lying
+fog and an operated follow spot for a bride's walk down the aisle at a
+private venue (no venue or city named, nothing added to /venues). Two
+photos. /rent-follow-spot-light (grand entrances card) and the clouds page
+(the "moments matter most" paragraph) each link to it from their prose.
+/post/tv-rental-founder-video-message-downtown-dallas: a 55 inch TV on
+wireless HDMI for a corporate celebration at CiboDivino Centro in downtown
+Dallas, the DJ running a founder video message from a laptop with the audio
+synced over Bluetooth (venue from Steve; client unnamed). One short muted
+clip with the person on the TV screen blurred, because she is recognizable
+and not cleared; its poster is the og image. /tv-rental-dallas links to it,
+and /venues gains CiboDivino Centro (Dallas), 349 venues.
+Blog index cards and schema, sitemap, _pages.json, llms files and the search
+index carry all three posts.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
