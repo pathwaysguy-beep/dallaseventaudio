@@ -389,6 +389,13 @@ section[id]{ scroll-margin-top:96px; }
     box-shadow:0 24px 60px -34px var(--glow), inset 0 1px 0 rgba(255,255,255,.05);
   }
 .fs-card:hover::before{ opacity:1; }
+/* two job photos under the moments grid (bundle 165), same pattern as the white column page */
+.sub-gallery{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; margin-top:22px; }
+.sub-gallery figure{ margin:0; border-radius:20px; overflow:hidden; border:1px solid var(--card-border); background:color-mix(in srgb, var(--bg-2) 52%, transparent); }
+.sub-gallery img{ display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
+.sub-gallery figcaption{ padding:14px 18px 16px; font-size:.9rem; line-height:1.6; color:var(--dim); }
+.sub-gallery figcaption a{ color:var(--a1); }
+@media (max-width:860px){ .sub-gallery{ grid-template-columns:1fr; } }
 .fs-card .tag{
     font-family:var(--font-display); font-weight:900; font-size:.7rem;
     letter-spacing:.16em; text-transform:uppercase; color:var(--a1);
@@ -1905,6 +1912,17 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
           <p>Bottle service arrivals, artist introductions, a car or product coming out from behind drape, a countdown moment. A hard beam cutting through haze is a different tool from wash and effect lighting, and it is what makes a reveal read as an event rather than a curtain being pulled.</p>
           <div class="best"><em>Best for</em> Club and rave nights, artist intros, product reveals, launches, New Year countdowns.</div>
         </div>
+      </div>
+
+      <div class="sub-gallery">
+        <figure data-reveal>
+          <picture><source type="image/avif" srcset="/images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-480w.avif 480w, /images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-768w.avif 768w, /images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-1200w.avif 1200w, /images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-1920w.avif 1920w" sizes="(max-width: 860px) calc(100vw - 56px), 553px"><source type="image/webp" srcset="/images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-480w.webp 480w, /images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-768w.webp 768w, /images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-1200w.webp 1200w, /images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony-1920w.webp 1920w" sizes="(max-width: 860px) calc(100vw - 56px), 553px"><img src="/images/blog/follow-spot-bride-aisle-low-lying-fog-wedding-ceremony.jpg" alt="A bride in a white gown stepping through a draped floral arch at the top of the aisle, lit by a follow spot, with low lying fog around the hem of her dress" loading="lazy" width="1920" height="1143"></picture>
+          <figcaption>A December wedding ceremony: our follow spot on the bride at the top of the aisle, with low lying fog at her feet. Read about <a href="/post/low-lying-fog-follow-spot-wedding-ceremony">the fog and follow spot for her walk down the aisle</a>.</figcaption>
+        </figure>
+        <figure data-reveal>
+          <picture><source type="image/avif" srcset="/images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-480w.avif 480w, /images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-768w.avif 768w, /images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-1200w.avif 1200w, /images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-1920w.avif 1920w" sizes="(max-width: 860px) calc(100vw - 56px), 553px"><source type="image/webp" srcset="/images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-480w.webp 480w, /images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-768w.webp 768w, /images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-1200w.webp 1200w, /images/blog/follow-spot-star-gobo-ceiling-create-church-richardson-1920w.webp 1920w" sizes="(max-width: 860px) calc(100vw - 56px), 553px"><img src="/images/blog/follow-spot-star-gobo-ceiling-create-church-richardson.jpg" alt="A yellow star projected on the ceiling panels at Create Church in Richardson by a follow spot with a star gobo, with the beam visible across the room" loading="lazy" width="1920" height="1080"></picture>
+          <figcaption>Create Church in Richardson: our follow spot fitted with a star gobo, putting a yellow star on the ceiling for a Christmas sermon. Read about <a href="/post/follow-spot-star-gobo-christmas-sermon-create-church">the star gobo and the sermon</a>.</figcaption>
+        </figure>
       </div>
 
       <div class="chips" data-reveal>

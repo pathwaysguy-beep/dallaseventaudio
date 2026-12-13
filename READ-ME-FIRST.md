@@ -113,6 +113,13 @@ and /venues gains CiboDivino Centro (Dallas), 349 venues.
 Blog index cards and schema, sitemap, _pages.json, llms files and the search
 index carry all three posts.
 
+Bundle 165 (13 December 2026): /rent-follow-spot-light gains two job photos
+under the moments grid, on Steve's ask: the bride in the spot at the wedding
+ceremony and the star gobo on the ceiling at Create Church. Both reuse the
+files already in images/blog from bundle 164, shown at 16:9 in a two-up
+`.sub-gallery` (the white column page's pattern, with its styles copied into
+this page), each with a caption linking to its post.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
