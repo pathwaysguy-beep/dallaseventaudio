@@ -913,6 +913,25 @@ a.chip::after{ content:' \2192'; opacity:.55; }
   }
   </script>
 
+<style>
+/* Photo gallery. Same grid as /gallery so the pattern stays one piece. */
+.gshots{
+  display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px; margin-top:30px;
+}
+.gshot{
+  position:relative; margin:0; overflow:hidden;
+  aspect-ratio:4/3; border-radius:14px;
+  border:1px solid var(--card-border); background-color:var(--bg-2);
+}
+.gshot img{ display:block; width:100%; height:100%; object-fit:cover; }
+.gshot figcaption{
+  position:absolute; left:0; right:0; bottom:0; padding:30px 13px 11px;
+  background:linear-gradient(to top, rgba(6,6,8,.93), transparent);
+  font-size:.73rem; line-height:1.45; color:var(--dim); letter-spacing:.015em;
+}
+@media (max-width:1040px){ .gshots{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+@media (max-width:520px){ .gshots{ grid-template-columns:1fr; } }
+</style>
 <!-- chrome-sync:fonts -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -2083,6 +2102,31 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
           <h3>Campus shows and talent nights<span>Student union stages, battle of the bands, talent shows</span></h3>
           <p>Campus live music runs on a tight window: the room is booked for something else in the morning and the crew is often students. We deliver, build, run the show and take it out on schedule, with a technician on the console the whole time. Our <a href="/college-school-university-events">college and university events</a> page covers the wider campus work.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="photos">
+    <div class="wrap">
+      <div class="section-head" data-reveal style="max-width:860px;">
+        <span class="kicker">Recent Shows</span>
+        <h2>Live music photos from recent DFW shows</h2>
+        <p class="sub">A holiday retail performance and a candlelit wedding ceremony, both run on our own PA and crew. More live event photos are in the full <a href="/gallery">photo gallery</a>.</p>
+      </div>
+
+      <div class="gshots">
+        <figure class="gshot" data-reveal>
+          <picture><source type="image/avif" srcset="/images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-480w.avif 480w, /images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-768w.avif 768w, /images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-1200w.avif 1200w, /images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-1920w.avif 1920w" sizes="(max-width: 640px) 332px, 269px"><source type="image/webp" srcset="/images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-480w.webp 480w, /images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-768w.webp 768w, /images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-1200w.webp 1200w, /images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas-1920w.webp 1920w" sizes="(max-width: 640px) 332px, 269px"><img src="/images/live-music-and-band-events/live-guitarist-holiday-performance-lowes-dallas.jpg" alt="A solo guitarist performing a holiday show in a Dallas retail parking lot, lit by patio heaters and our PA speakers" loading="lazy" width="800" height="600"></picture>
+          <figcaption>Holiday guitar performance, Dallas retail lot</figcaption>
+        </figure>
+        <figure class="gshot" data-reveal>
+          <picture><source type="image/avif" srcset="/images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-480w.avif 480w, /images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-768w.avif 768w, /images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-1200w.avif 1200w, /images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-1920w.avif 1920w" sizes="(max-width: 640px) 332px, 269px"><source type="image/webp" srcset="/images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-480w.webp 480w, /images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-768w.webp 768w, /images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-1200w.webp 1200w, /images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas-1920w.webp 1920w" sizes="(max-width: 640px) 332px, 269px"><img src="/images/live-music-and-band-events/live-performance-wide-pa-speakers-lowes-dallas.jpg" alt="A wide view of a holiday live performance with both PA speakers flanking the small stage in a Dallas parking lot" loading="lazy" width="800" height="600"></picture>
+          <figcaption>Both PA speakers flanking the stage</figcaption>
+        </figure>
+        <figure class="gshot" data-reveal>
+          <picture><source type="image/avif" srcset="/images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-480w.avif 480w, /images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-768w.avif 768w, /images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-1200w.avif 1200w, /images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-1920w.avif 1920w" sizes="(max-width: 640px) 332px, 269px"><source type="image/webp" srcset="/images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-480w.webp 480w, /images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-768w.webp 768w, /images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-1200w.webp 1200w, /images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view-1920w.webp 1920w" sizes="(max-width: 640px) 332px, 269px"><img src="/images/live-music-and-band-events/jazz-trio-candlelit-ceremony-stage-valley-view.jpg" alt="A jazz trio with saxophone, guitar and upright bass on a candlelit ceremony stage at Towering Oaks in Valley View" loading="lazy" width="800" height="600"></picture>
+          <figcaption>Jazz trio on a candlelit stage, Towering Oaks</figcaption>
+        </figure>
       </div>
     </div>
   </section>

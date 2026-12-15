@@ -130,6 +130,28 @@ files already in images/blog from bundle 164, shown at 16:9 in a two-up
 `.sub-gallery` (the white column page's pattern, with its styles copied into
 this page), each with a caption linking to its post.
 
+Bundle 167 (14 December 2026): nine new job photos from a HoneyBook-to-iCloud
+photo match, reviewed and approved by Steve one at a time, wired onto 9 pages.
+Faces blurred where flagged (the subcontracted performer on
+/live-music-and-band-events, the crowd shot cropped for /rent-uplighting and
+/weddings, and the jazz trio on /gallery and /live-music-and-band-events); five
+photos needed no blur. New tiles: /rent-uplighting and /weddings (ballroom
+uplighting over a reception, and string lights, the latter also on
+/private-events), /live-music-and-band-events (new "Recent Shows" section: a
+holiday guitarist, the PA from the same show, and the candlelit jazz trio, the
+trio photo also on /gallery), /services-dj (new section: the AlphaTheta XDJ-AZ
+booth with the WolfMix WMX1 controller in close-up), /corporate-events and
+/feedback-free-microphone-rentals (a podium microphone in an empty banquet
+room, captioned with the De-Feedback system), and /rent-dj-lighting (an
+Intimidator Spot 360QD gobo over a ballroom, marked as a real job next to the
+Payze Reviews demo stills). Also fixed in place: the bride photo on the 12
+December low-lying-fog post, blurred (her face and a second person at the
+right edge), closing the open item from bundles 162/165. New images under
+images/uplighting, images/weddings, images/live-music-and-band-events,
+images/gallery, images/dj-services, images/corporate-events, images/mics,
+images/dj-lighting and images/private-events. Sitemap lastmods bumped on all 9
+touched pages.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
