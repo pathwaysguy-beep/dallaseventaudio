@@ -152,6 +152,34 @@ images/gallery, images/dj-services, images/corporate-events, images/mics,
 images/dj-lighting and images/private-events. Sitemap lastmods bumped on all 9
 touched pages.
 
+Bundle 168 (14 December 2026): new service page, /karaoke-rental-dallas,
+and concierge prompt v11. Karaoke is sold as one hosted package, never a
+machine to pick up (Steve, 14 December): a sound system chosen for the room,
+wireless microphones counted for singing and announcements, a lyrics screen
+sized to the event (confidence monitor, TV on a tripod stand, or projector and
+large screen), professional DJ services included, KaraFun karaoke software and
+De-Feedback. The page was built from the TV rental page's shell after a trend
+scan found about 90 searches a month in Dallas-Fort Worth for karaoke machine
+rental and 70 for karaoke rental dallas, with 2 Search Console impressions in
+90 days. Karaoke stays organic: no Google Ads campaign for it (Steve, 14
+December). KaraFun features on the page come from karafun.com/features and
+are worded as things the software does. Photos are borrowed from the
+microphone page on Steve's ask (the wedding toast, the three microphones in
+the shop, the De-Feedback clip) until real karaoke photos arrive; replace
+them when they do. The page is in the Audio menu (header and drawer
+fragments), in the footer's Audio Rentals column on the 85 pages that have
+one, in the DJ group of tools/build_llms.py, and linked from the prose of
+/services-dj, /private-events, /corporate-events and
+/feedback-free-microphone-rentals. Sitemap, _pages.json, llms files and the
+search index carry it. DEA does not offer pipe and drape.
+
+Concierge prompt v11 (dea-concierge/src/prompt.js, same bundle; it goes live
+only after `wrangler deploy`): DEA's number rides with every contact ask, a
+venue list generated from venues.html answers "have you worked at X", events
+four to fourteen days out get a phone ask, plus karaoke, job seekers and a
+single wording for cities beyond the delivery area. When /venues grows,
+regenerate the VENUES WE HAVE WORKED block from the page.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
