@@ -349,6 +349,8 @@ test("the prompt carries the white column speakers", async () => {
 test("the prompt carries karaoke, the venue list and the v11 contact rules", async () => {
   const { DEA_SYSTEM_PROMPT } = await import("../src/prompt.js");
   assert.ok(DEA_SYSTEM_PROMPT.includes("## Karaoke"));
+  assert.ok(DEA_SYSTEM_PROMPT.includes("## Corporate event DJ"));
+  assert.ok(DEA_SYSTEM_PROMPT.includes("- /corporate-event-dj-dallas:"));
   assert.ok(DEA_SYSTEM_PROMPT.includes("- /karaoke-rental-dallas:"));
   assert.ok(DEA_SYSTEM_PROMPT.includes("# VENUES WE HAVE WORKED"));
   assert.ok(DEA_SYSTEM_PROMPT.includes("The Adolphus"));

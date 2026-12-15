@@ -152,6 +152,21 @@ images/gallery, images/dj-services, images/corporate-events, images/mics,
 images/dj-lighting and images/private-events. Sitemap lastmods bumped on all 9
 touched pages.
 
+Bundle 169 (14 December 2026): new service page, /corporate-event-dj-dallas,
+and concierge prompt v11.1. Built from Steve's description of the service
+(14 December): full service, PA speakers fit to guest count, room and music
+vibe; background music or open dance floor; speeches or none; awards,
+holiday and quarterly meeting dinner formats; popular packages add brand
+color uplighting and a monogram projector with the company logo; playlists
+curated per moment or supplied by the client; an advance run of show
+meeting; De-Feedback on the microphones. Steve cleared all corporate client
+names the same day ("no one has restricted me"), so Bvlgari is named. The
+page does not claim MC or hosting duties. Photos are borrowed from the white
+column, line array, DJ services and corporate pages until event photos are
+pulled. Linked from the Events menu, the footer Events column, /services-dj,
+/corporate-events and the Black Friday week post. Target: "corporate event
+dj" (50 a month in DFW), where /services-dj sat at position 42.
+
 Bundle 168 (14 December 2026): new service page, /karaoke-rental-dallas,
 and concierge prompt v11. Karaoke is sold as one hosted package, never a
 machine to pick up (Steve, 14 December): a sound system chosen for the room,

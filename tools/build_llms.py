@@ -12,7 +12,7 @@ GROUPS = [
  ('Sound', ['services-audio','rent-sound-equipment','rent-line-array-speaker-system','rent-bassboss-subwoofers','dj-speaker-rental','flat-panel-audio-dml500','white-column-speaker-rental-dallas','feedback-free-microphone-rentals','equipment-list']),
  ('Lighting and effects', ['services-lighting','rent-uplighting','rent-dj-lighting','monogram-projector','rent-laser-light-show','rent-follow-spot-light','rent-fog-machine','rent-dancing-on-the-clouds-low-lyin','services-extra']),
  ('Video', ['projector-screen-rental','tv-rental-dallas','live-streaming-services','services-photo-and-video']),
- ('DJ', ['services-dj','karaoke-rental-dallas','rent-sound-equipment/cdj-rental-dallas']),
+ ('DJ', ['services-dj','corporate-event-dj-dallas','karaoke-rental-dallas','rent-sound-equipment/cdj-rental-dallas']),
  ('The company', ['our-story','our-work','venues','gallery','what-others-are-saying','contact','privacy']),
 ]
 HOST = 'https://www.dallaseventaudio.com'
