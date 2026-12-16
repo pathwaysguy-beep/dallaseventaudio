@@ -690,6 +690,12 @@ a.chip::after{ content:' \2192'; opacity:.55; }
     .vid-lead{ aspect-ratio:9/16; max-width:460px; margin-left:auto; margin-right:auto; border-radius:14px; }
   }
   @media (prefers-reduced-motion: reduce){ .vid-lead .vid{ display:none; } }
+  /* Bundle 170. The boxes drawn in the clip look like buttons and visitors
+     click them. A clear button now sits over each box and jumps the clip to
+     the moment that box lights up. */
+  .sp-hit{ position:absolute; z-index:2; margin:0; padding:0; border:0; background:none; border-radius:10px; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .sp-hit:hover{ box-shadow:inset 0 0 0 2px color-mix(in srgb, var(--ink) 55%, transparent); }
+  .sp-hit:focus-visible{ outline:2px solid var(--a1); outline-offset:2px; }
 
   /* Photo panels carry a real image element so the picture has alt text and
      can be indexed. The panel keeps its own background gradient underneath,
@@ -1921,6 +1927,47 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
         pick();
         if (mq.addEventListener) mq.addEventListener('change', pick);
         else if (mq.addListener) mq.addListener(pick);
+
+        /* Bundle 170. Clear buttons over the boxes drawn in the clip. Each
+           holds the time (seconds) its box lights up, the same in both cuts,
+           and its place as a share of the frame: left, top, width, height,
+           first for the wide cut, then for the tall cut. Measured from the
+           two video files; redo them if either file is replaced. */
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var wrap = v.parentNode;
+        var steps = [
+          ['Camera audio: microphone',        3.6, [4.4,26,13.6,13],   [3.5,10,32,9.2]],
+          ['Camera audio: the room',          4.0, [20.8,26,13.6,13],  [3.5,21,32,9]],
+          ['Camera audio: camera',            4.4, [37.2,26,13.6,13],  [3.5,31.6,32,9]],
+          ['Camera audio: stream',            4.8, [53.8,26,13.8,13],  [3.5,42.6,32,9]],
+          ['Board feed: microphone receiver', 9.9, [4.2,52,13.8,13],   [65,9.8,31.5,9.4]],
+          ['Board feed: AI De-Feedback',     10.5, [19,52,13,13],      [65,19.8,31.5,8.2]],
+          ['Board feed: console',            15.2, [32.8,52,9.6,13],   [65,28.6,31.5,7]],
+          ['Board feed: switcher',           15.6, [43.4,52,9.8,13],   [65,35.9,31.5,6]],
+          ['Board feed: stream',             16.1, [54.2,52,13.6,13],  [65,42.6,31.5,9]]
+        ];
+        var hits = steps.map(function (st) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'sp-hit';
+          b.setAttribute('aria-label', 'Play the animation from: ' + st[0]);
+          b.addEventListener('click', function () {
+            try { v.currentTime = st[1]; var pr = v.play(); if (pr && pr.catch) pr.catch(function(){}); } catch (e) {}
+            try { if (typeof window.gtag === 'function') window.gtag('event', 'signal_path_tap', { step: st[0], page_path: location.pathname }); } catch (e) {}
+            try { if (typeof window.clarity === 'function') window.clarity('event', 'signal_path_tap'); } catch (e) {}
+          });
+          wrap.appendChild(b);
+          return b;
+        });
+        function place() {
+          var k = mq.matches ? 3 : 2;
+          hits.forEach(function (b, i) {
+            var r = steps[i][k];
+            b.style.left = r[0] + '%'; b.style.top = r[1] + '%'; b.style.width = r[2] + '%'; b.style.height = r[3] + '%';
+          });
+        }
+        place();
+        if (mq.addEventListener) mq.addEventListener('change', place);
+        else if (mq.addListener) mq.addListener(place);
       })();
       </script>
     </div>

@@ -46,7 +46,7 @@ def _text(f):
     s = open(f, encoding='utf-8').read()
     m = re.search(r'<main[^>]*>(.*?)</main>', s, re.S)
     b = m.group(1) if m else s
-    b = re.sub(r'<(script|style|svg|noscript)[^>]*>.*?</\\1>', ' ', b, flags=re.S)
+    b = re.sub(r'<(script|style|svg|noscript)[^>]*>.*?</\1>', ' ', b, flags=re.S)  # bundle 170: the backreference was doubled, so nothing was ever stripped
     b = re.sub(r'<h1[^>]*>(.*?)</h1>', lambda x: '\n\n# ' + re.sub('<[^>]+>', '', x.group(1)) + '\n\n', b, flags=re.S)
     b = re.sub(r'<h2[^>]*>(.*?)</h2>', lambda x: '\n\n## ' + re.sub('<[^>]+>', '', x.group(1)) + '\n\n', b, flags=re.S)
     b = re.sub(r'<h3[^>]*>(.*?)</h3>', lambda x: '\n\n### ' + re.sub('<[^>]+>', '', x.group(1)) + '\n\n', b, flags=re.S)

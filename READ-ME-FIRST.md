@@ -1804,3 +1804,36 @@ Desktop was fine because the groups are shorter in columns.
   to hit this; no other page had one at phone or desktop sizes.
 - /davidsbridalfrisco is outside the chrome sync; check its own reveal script
   if it ever gets a long block.
+
+
+## Quote form placeholder, card links by device, clickable signal path (bundle 170, 15 December 2026)
+
+- /contact: the HoneyBook form is a download of about 1.8 MB that starts when
+  the visitor reaches the form, and until it arrived the form box was blank.
+  Clarity kept showing phone visitors who tapped a quote button, reached
+  /contact and left within seconds (22 November, 7 December, 15 December).
+  The box now holds a form-shaped placeholder, "Loading the quote form"
+  (id hbWait). The page script hides it when the HoneyBook frame has loaded,
+  or 2.5 seconds after the frame is added. If no frame has loaded 7 seconds
+  after the page asked for the form, the placeholder adds a line with the
+  phone number and email and logs quote_form_slow to GA4 and Clarity. That
+  event count is the measure of how often the form is slow.
+- Card quote links (pilot from bundle 157, CDJ and projector pages): with a
+  mouse only the "Get a quote for this" line is the link now; touch screens
+  keep the whole card. Week one: 5 desktop card clicks, all on day one, no
+  form sent in those sessions and one immediate back-out; 5 phone taps on
+  the CDJ page, 3 of which became texts to 817-210-7957. The texts are
+  tracked in the project note claude/website-texts-log.md.
+- /live-streaming-services: the signal path clip at the top is a video, and
+  its boxes (MIC, ROOM, CAMERA, STREAM and the board feed row) look like
+  buttons. One desktop visitor clicked them 8 times in 6 seconds on
+  10 December. Clear buttons (class sp-hit) now sit over the boxes and jump
+  the clip to the second that box lights up; the clip's own caption for that
+  step follows. Times and positions are in the page script beside the clip,
+  one set for the wide cut and one for the tall cut, measured from the two
+  video files. If either video is replaced, measure them again. Not added
+  when the visitor asks for reduced motion (the clip is hidden then). GA4 and
+  Clarity event: signal_path_tap (step).
+- Not done, considered: starting the form download from the quote buttons on
+  other pages. The download cannot carry across a page change, and a cache
+  warm-up would touch the shared chrome on every page for an unknown gain.

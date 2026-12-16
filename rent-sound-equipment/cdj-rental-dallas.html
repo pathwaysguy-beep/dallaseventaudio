@@ -474,7 +474,13 @@ a.chip::after{ content:' \2192'; opacity:.55; }
 .q-link::after{ content:""; position:absolute; inset:0; z-index:1; }
 .q-link:focus-visible{ outline:none; }
 .q-link:focus-visible::after{ outline:2px solid var(--a1); outline-offset:-2px; border-radius:inherit; }
-.unit:hover .q-link, .room:hover .q-link{ text-decoration:underline; }
+.q-link:hover{ text-decoration:underline; }
+/* Bundle 170. With a mouse only the line itself is the link: in the first
+   week every desktop card click left the page and none led to a quote, while
+   phone taps did. Touch screens keep the whole card. */
+@media (hover:hover) and (pointer:fine){
+.q-link::after{ content:none; }
+}
 .unit a:not(.q-link), .room a:not(.q-link){ position:relative; z-index:2; }
 .unit-body{ display:flex; flex-direction:column; flex:1; }
 .unit .q-line{ margin-top:auto; padding-top:14px; }

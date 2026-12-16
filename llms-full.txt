@@ -4182,28 +4182,6 @@ DMX Presets
 ## Your run sheet, on three buttons.
 We build your looks into presets at load-in, one for each moment on the schedule. Your DJ or planner brings up the next one with a single button press, whether the night is a wedding reception, a conference or a gender reveal.
 At a recent wedding the uplights held a warm white through cocktail hour and dinner. After the speeches the bride had a surprise for the room, and on her cue the walls went to alternating shades of pink with animated color chases running from our Wolfmix DMX console: a gender reveal, in light. When the DJ opened the dance floor, the uplights switched to following the beat of the music and stayed there for the rest of the party. Three looks, three buttons, one room.
-/* Two cuts of the same piece: 16:9 for desktop, 9:16 for phones, because
-the landscape type renders at about 10px on a 390px screen and cannot
-be read. The attribute is not honoured by browsers for
-video, so the swap is done here, before the element starts loading. */
-(function () {
-var v = document.getElementById('presetsClip');
-if (!v) return;
-var mq = window.matchMedia('(max-width: 780px)');
-function pick() {
-var portrait = mq.matches;
-var want = v.getAttribute(portrait ? 'data-portrait' : 'data-landscape');
-var wantPoster = v.getAttribute(portrait ? 'data-poster-portrait' : 'data-poster-landscape');
-var src = v.querySelector('source');
-if (src.getAttribute('src') === want) return;
-src.setAttribute('src', want);
-v.setAttribute('poster', wantPoster);
-v.load();
-}
-pick();
-if (mq.addEventListener) mq.addEventListener('change', pick);
-else if (mq.addListener) mq.addListener(pick);
-})();
 Try It Yourself
 ## Mix an uplighting color on a virtual wall.
 Our uplights hold six colors of LED behind one lens: red, green, blue, white, amber and UV. The color that lands on your wall is all six of them adding together. Move the faders the way a technician does at load in, change the surface you are aiming at, and watch what the room gives back.
@@ -4228,152 +4206,6 @@ UV puts out very little visible light of its own. Point it at white drape, linen
 The same fader positions land differently on white drape, on a gray ballroom wall and on brick, because a wall reflects only what it already contains. Deep blue on brick nearly disappears. That is why we walk your venue before we promise a color, and why we set color on site rather than from a swatch emailed ahead of time.
 ### A real room adds light of its own
 This is a simulation, built for the fun of it. House lights, candles, window light at golden hour and whatever your photographer is bouncing off the ceiling all move the answer, which is what the walkthrough on the day of your event is for.
-(function(){
-"use strict";
-/* Approximate visible output of each die in an RGBWA+UV fixture.
-w is a warm 3200K white, a is a true amber, uv is 395nm which reads
-as a dim violet to the eye but drives fluorescence hard. */
-var CH = [
-{ k:'r', name:'Red', rgb:[255, 8, 12], gain:1.00, css:'#ff3040' },
-{ k:'g', name:'Green', rgb:[ 24,255, 60], gain:1.00, css:'#31ff6e' },
-{ k:'b', name:'Blue', rgb:[ 20, 46,255], gain:1.00, css:'#3c62ff' },
-{ k:'w', name:'White', rgb:[255,238,214], gain:1.00, css:'#fff0d8' },
-{ k:'a', name:'Amber', rgb:[255,142, 18], gain:1.00, css:'#ff9020' },
-{ k:'uv', name:'UV', rgb:[ 78, 10,190], gain:0.30, css:'#6a1ede' }
-];
-var v = { r:0, g:0, b:0, w:0, a:0, uv:0 };
-var WALLS = [
-{ id:'drape', name:'White drape', rgb:[242,240,236], fluor:1.00, tex:'drape' },
-{ id:'ivory', name:'Ivory wall', rgb:[232,224,206], fluor:0.72, tex:'flat' },
-{ id:'gray', name:'Gray wall', rgb:[152,152,156], fluor:0.28, tex:'flat' },
-{ id:'brick', name:'Brick', rgb:[124, 74, 56], fluor:0.10, tex:'brick' },
-{ id:'wood', name:'Wood panel', rgb:[107, 74, 44], fluor:0.08, tex:'wood' },
-{ id:'black', name:'Black drape', rgb:[ 26, 26, 32], fluor:0.05, tex:'drape' }
-];
-var wall = WALLS[0];
-var PRESETS = [
-{ name:'Blush', v:{r:210,g: 40,b: 70,w:170,a: 40,uv: 0} },
-{ name:'Deep amber', v:{r:120,g: 20,b: 0,w: 20,a:255,uv: 0} },
-{ name:'Ice blue', v:{r: 0,g: 90,b:255,w:120,a: 0,uv: 0} },
-{ name:'Magenta', v:{r:255,g: 0,b:190,w: 0,a: 0,uv: 0} },
-{ name:'Warm white', v:{r: 60,g: 20,b: 0,w:255,a:150,uv: 0} },
-{ name:'Emerald', v:{r: 0,g:255,b: 90,w: 30,a: 0,uv: 0} },
-{ name:'Sunset', v:{r:255,g: 40,b: 0,w: 30,a:190,uv: 0} },
-{ name:'Blacklight', v:{r: 0,g: 0,b: 40,w: 0,a: 0,uv:255} },
-{ name:'Lavender', v:{r:130,g: 30,b:220,w: 90,a: 0,uv: 60} },
-{ name:'Champagne', v:{r: 90,g: 45,b: 0,w:230,a:110,uv: 0} }
-];
-function mix(){
-var r=0,g=0,b=0;
-for(var i=0;i 255){ r=r/m*255; g=g/m*255; b=b/m*255; }
-return { r:r, g:g, b:b, i:intensity, uv:v.uv/255 };
-}
-function hex(r,g,b){
-function h(n){ n=Math.round(Math.max(0,Math.min(255,n))).toString(16); return n.length 0.75?'White':'Soft white';
-var base;
-/* a red lifted with white reads as blush or pink, not as red */
-if((h =336) && sat =340) base='Red';
-else if(h 0.92 && inten>0.85) qual='Saturated ';
-if(inten 0){ var boost=Math.min(255,lm*1.55)/lm; lr*=boost; lg*=boost; lb*=boost; }
-ctx.globalCompositeOperation='lighter';
-var step=W/(n+1);
-for(var i=1;i 0.02 && wall.fluor>0.05){
-ctx.filter='blur(30px)';
-var fa=m.uv*wall.fluor*0.55;
-ctx.fillStyle='rgba(196,186,255,'+fa.toFixed(3)+')';
-ctx.fillRect(0,WALLTOP,W,FLOOR-WALLTOP);
-ctx.filter='blur(60px)';
-ctx.fillStyle='rgba(120,70,255,'+(m.uv*0.22).toFixed(3)+')';
-ctx.fillRect(0,0,W,H);
-}
-if(hz>0.01 && m.i>0.02){
-ctx.filter='blur(70px)';
-var ha=hz*m.i*0.34;
-var hg=ctx.createLinearGradient(0,FLOOR,0,WALLTOP);
-hg.addColorStop(0,'rgba('+(lr|0)+','+(lg|0)+','+(lb|0)+','+ha.toFixed(3)+')');
-hg.addColorStop(1,'rgba('+(lr|0)+','+(lg|0)+','+(lb|0)+',0)');
-ctx.fillStyle=hg; ctx.fillRect(0,0,W,FLOOR);
-}
-ctx.globalCompositeOperation='source-over';
-ctx.filter='none';
-for(var j=1;j R ' + v.r + '   G ' + v.g + '   B ' + v.b +
-'   W ' + v.w + '   A ' + v.a + '   UV ' + v.uv + ' ' +
-'On ' + wall.name.toLowerCase() + ', ' + document.getElementById('mxCount').value +
-' fixtures, this reads as ' + hx.toUpperCase() + ' .';
-}
-var fw=document.getElementById('mxFaders');
-CH.forEach(function(c){
-var d=document.createElement('div'); d.className='mx-fader'; d.style.color=c.css;
-d.innerHTML =
-'
-' +
-' ' +
-' 0
-' +
-' '+(c.k==='uv'?'UV':c.name)+' ';
-fw.appendChild(d);
-var inp=d.querySelector('input');
-inp.addEventListener('input',function(){
-v[c.k]=parseInt(inp.value,10);
-document.getElementById('mxv-'+c.k).textContent=v[c.k];
-stopFade(); draw();
-});
-function setAll(o){
-CH.forEach(function(c){
-v[c.k]=o[c.k]|0;
-document.getElementById('mxf-'+c.k).value=v[c.k];
-document.getElementById('mxv-'+c.k).textContent=v[c.k];
-});
-draw();
-}
-var ww=document.getElementById('mxWalls');
-WALLS.forEach(function(x,idx){
-var b=document.createElement('button');
-b.type='button';
-b.setAttribute('aria-pressed', idx===0?'true':'false');
-b.innerHTML=' '+x.name;
-b.addEventListener('click',function(){
-wall=x;
-Array.prototype.forEach.call(ww.children,function(o){o.setAttribute('aria-pressed','false');});
-b.setAttribute('aria-pressed','true');
-document.getElementById('mxWallName').textContent=x.name;
-draw();
-});
-ww.appendChild(b);
-});
-var pw=document.getElementById('mxPresets');
-PRESETS.forEach(function(p){
-var b=document.createElement('button'); b.type='button'; b.textContent=p.name;
-b.addEventListener('click',function(){ stopFade(); setAll(p.v); });
-pw.appendChild(b);
-});
-document.getElementById('mxCount').addEventListener('input',function(){
-document.getElementById('mxCountTxt').textContent=this.value; draw();
-});
-document.getElementById('mxHaze').addEventListener('input',function(){
-document.getElementById('mxHazeTxt').textContent=this.value+'%'; draw();
-});
-/* crossfade program, driven by the clock so the speed is the same on a
-60Hz laptop, a 120Hz display and a throttled tab */
-var fadeId=0, fadeStep=0, fadeT=0, fadeLast=0, fadeBtn=document.getElementById('mxFade');
-var LEG_MS=5200;
-var SEQ=[PRESETS[0].v,PRESETS[2].v,PRESETS[5].v,PRESETS[6].v,PRESETS[8].v,PRESETS[4].v];
-function lerp(a,b,t){ var o={}; CH.forEach(function(c){ o[c.k]=Math.round(a[c.k]+(b[c.k]-a[c.k])*t); }); return o; }
-function now(){ return (window.performance && window.performance.now) ? window.performance.now() : +new Date(); }
-/* The stage is a 1560 by 960 canvas drawn with stacked blur filters, so
-one frame costs real time on a phone. The fade therefore paints at most
-about 20 times a second rather than on every animation frame, and it
-only runs while the stage is on screen; see the observer below. Before
-this, the loop ran at full frame rate from 900 ms after load for as long
-as the tab was open, whether or not the mixer was in view, and
-Lighthouse on a mobile profile put the page's blocking time in the tens
-of seconds. */
-var FRAME_MS=50;
-function tick(){
-var t=now(), dt=Math.min(400, t-fadeLast);
-if(dt =1){ fadeT-=1; fadeStep=(fadeStep+1)%SEQ.length; }
-var from=SEQ[fadeStep], to=SEQ[(fadeStep+1)%SEQ.length];
-var e=fadeT
 The Same Job, Thirteen Colors
 ## What each color does to a real room.
 Every one of these is a real DFW room we lit. Wood soaks up color and wants more of it. White drape gives it back. Stone goes cool. Find the room closest to yours and you have your answer faster than any swatch will give it to you.
@@ -5583,7 +5415,6 @@ Page: Dancing on the Clouds, Dry Ice Fog Rental
 URL: https://www.dallaseventaudio.com/rent-dancing-on-the-clouds-low-lyin
 Summary: Dry ice and low lying fog machine rental in Dallas-Fort Worth. Four sizes of cloud, delivered and run by our on-site technician. Dancing on the clouds, done right.
 
-/* Bundle 110: the hero clip (about 460 KB) is attached only on wider screens, after the page has loaded, so phones never fetch it and it stays out of the first paint. */(function(){var hf=document.querySelector('.herofilm');if(!hf)return;if(window.matchMedia&&matchMedia('(max-width:700px)').matches){hf.parentNode.removeChild(hf);return;}function go(){var v=hf.querySelector('video');if(!v)return;[].forEach.call(v.querySelectorAll('source[data-src]'),function(x){x.src=x.getAttribute('data-src');x.removeAttribute('data-src');});v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}if(document.readyState==='complete')go();else window.addEventListener('load',go);})();
 Home / Lighting Services / Dry Ice & Low Lying Fog
 # Dancing on the clouds and dry ice low lying fog rental in Dallas-Fort Worth
 Chauvet Nimbus · Chauvet Nimbus Jr · Chauvet DJ Cumulus · ADJ Entour Ice
@@ -5860,97 +5691,6 @@ Next Step
 Tell us the date, the venue and the moments you want the cloud on, and we’ll send you a straightforward quote within 24 hours, with the size we would bring and why.
 Get a fog machine quote
 Call 817-210-7957
-(function(){
-var track = document.getElementById('reelTrack');
-if(!track) return;
-var prev = document.getElementById('reelPrev');
-var next = document.getElementById('reelNext');
-function step(){
-var card = track.querySelector('.vid');
-var w = card ? card.getBoundingClientRect().width : 280;
-return Math.round((w + 16) * 2);
-}
-if(prev) prev.addEventListener('click', function(){ track.scrollBy({left: -step(), behavior:'smooth'}); });
-if(next) next.addEventListener('click', function(){ track.scrollBy({left: step(), behavior:'smooth'}); });
-var vids = track.querySelectorAll('video');
-if(!('IntersectionObserver' in window)){ return; }
-var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-if(mq && mq.matches){
-vids.forEach(function(v){ v.setAttribute('controls',''); });
-return;
-}
-var vo = new IntersectionObserver(function(entries){
-entries.forEach(function(e){
-var v = e.target;
-if(e.isIntersecting){
-if(v.preload === 'none'){ v.preload = 'auto'; v.load(); }
-var p = v.play();
-if(p && p.catch){ p.catch(function(){}); }
-} else {
-v.pause();
-}
-});
-}, {threshold: 0.4});
-vids.forEach(function(v){ vo.observe(v); });
-})();
-(function(){
-var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-if(reduce && reduce.matches) return;
-if(window.matchMedia('(hover: none)').matches) return;
-var beds = document.querySelectorAll('.cloudpage .fogbed, .cloudpage .beams');
-if(!beds.length) return;
-var target = 0, current = 0, queued = false;
-function apply(){
-queued = false;
-current += (target - current) * 0.12;
-for(var i=0;i 0.4){ queued = true; requestAnimationFrame(apply); }
-}
-window.addEventListener('mousemove', function(e){
-target = ((e.clientX / window.innerWidth) - 0.5) * 44;
-if(!queued){ queued = true; requestAnimationFrame(apply); }
-}, {passive:true});
-})();
-(function(){
-var vids = Array.prototype.slice.call(
-document.querySelectorAll('.herofilm video, .fogfilm video'));
-if(!vids.length) return;
-var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-if(mq && mq.matches){
-vids.forEach(function(v){
-try{ v.pause(); v.removeAttribute('autoplay'); v.removeAttribute('loop'); }catch(e){}
-});
-return;
-}
-if(!('IntersectionObserver' in window)){ return; }
-var vo = new IntersectionObserver(function(entries){
-entries.forEach(function(e){
-var v = e.target;
-if(e.isIntersecting){
-if(v.preload === 'none'){ v.preload = 'auto'; v.load(); }
-var p = v.play();
-if(p && p.catch){ p.catch(function(){}); }
-} else {
-try{ v.pause(); }catch(err){}
-}
-});
-}, {threshold: 0.2});
-vids.forEach(function(v){ vo.observe(v); });
-})();
-(function(){
-document.addEventListener('click', function(e){
-var a = e.target && e.target.closest && e.target.closest('a.see-floor');
-if(!a) return;
-var fig = document.getElementById(a.getAttribute('href').slice(1));
-if(!fig) return;
-e.preventDefault();
-fig.scrollIntoView({behavior:'smooth', block:'center', inline:'center'});
-document.querySelectorAll('.reel .vid.lit').forEach(function(f){ f.classList.remove('lit'); });
-fig.classList.add('lit');
-var v = fig.querySelector('video');
-if(v){ if(v.preload === 'none'){ v.preload = 'auto'; v.load(); } var p = v.play(); if(p && p.catch){ p.catch(function(){}); } }
-setTimeout(function(){ fig.classList.remove('lit'); }, 4000);
-});
-})();
 
 ---
 
@@ -6161,35 +5901,6 @@ Monogram projection
 TV rental
 Screens up to 150 inches
 An ultra short throw projector and ambient light rejecting screen on the stage of a Dallas hotel ballroom general session, with the house lights on.
-/* Two cuts of the same piece, picked by width before anything loads, and
-attached only when the clip is one viewport away. */
-(function () {
-var v = document.getElementById('projClip');
-if (!v) return;
-var mq = window.matchMedia('(max-width: 780px)');
-var live = false;
-function pick() {
-var base = v.getAttribute(mq.matches ? 'data-portrait' : 'data-landscape');
-v.setAttribute('poster', v.getAttribute(mq.matches ? 'data-poster-portrait' : 'data-poster-landscape'));
-if (!live) return;
-while (v.firstChild) v.removeChild(v.firstChild);
-[['webm', 'video/webm'], ['mp4', 'video/mp4']].forEach(function (k) {
-var s = document.createElement('source');
-s.src = base + '.' + k[0]; s.type = k[1]; v.appendChild(s);
-});
-v.load();
-var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
-}
-pick();
-if (mq.addEventListener) mq.addEventListener('change', pick);
-else if (mq.addListener) mq.addListener(pick);
-function go() { if (live) return; live = true; pick(); }
-if (!('IntersectionObserver' in window)) { go(); return; }
-var io = new IntersectionObserver(function (e) {
-if (e[0].isIntersecting) { go(); io.disconnect(); }
-}, { rootMargin: '100% 0px' });
-io.observe(v);
-})();
 Package one
 ## Ultra short throw projector rental and ambient light rejecting screens for bright rooms
 Rig Epson PowerLite 700U · 150 inch CLR screen · ultra short throw
@@ -6531,26 +6242,6 @@ Photo & video
 Signal Path
 ## Same room, same microphone, two ways to reach your remote audience.
 One route runs across the room into a camera, which hears the presenter along with the air conditioning and the row behind you. The other runs into our console, gets processed channel by channel, and reaches the switcher as a board feed.
-/* Two cuts of the same piece. The landscape type renders at roughly 10px
-on a 390px screen, and is not honoured for video, so the
-file is picked here, before the element starts loading. */
-(function () {
-var v = document.getElementById('streamClip');
-if (!v) return;
-var mq = window.matchMedia('(max-width: 780px)');
-function pick() {
-var p = mq.matches;
-var want = v.getAttribute(p ? 'data-portrait' : 'data-landscape');
-var src = v.querySelector('source');
-if (src.getAttribute('src') === want) return;
-src.setAttribute('src', want);
-v.setAttribute('poster', v.getAttribute(p ? 'data-poster-portrait' : 'data-poster-landscape'));
-v.load();
-}
-pick();
-if (mq.addEventListener) mq.addEventListener('change', pick);
-else if (mq.addListener) mq.addListener(pick);
-})();
 The Signal Path
 ## How the stream is built
 Five stages, start to finish. The order matters, because the audio is cleaned up before it ever reaches the video side rather than after.
@@ -7155,7 +6846,7 @@ Every package is quoted for your event. Send us the date, the venue and the gues
 A host logo projected on a ballroom wall at a corporate event in Plano.
 De-Feedback
 ## Speeches and awards on microphones that stay clear
-The speech is the part of a corporate event people remember, and the part where a squealing microphone does the most damage. Ours include AI-powered De-Feedback.
+The speech is the part of a corporate event people remember, so the microphone has to be right. Every microphone we bring includes AI-powered De-Feedback.
 Presenters walk, turn toward the speakers and hold a microphone at every distance from their mouth. The De-Feedback system listens on every channel for the frequency that is about to ring and takes it out while the voice carries on. Your CEO, your award winners and the colleague giving a toast all sound the way they do in conversation, only louder.
 Microphone rentals
 How De-Feedback works
@@ -8901,8 +8592,9 @@ Request a Quote
 Your event date, the venue, and a rough headcount is enough to get a real quote back. Everything else makes it more accurate, and anything still undecided can stay undecided. The form takes about a minute, all of it can change later, and working out what an event needs is our job.
 Only your name, email, event date and event type are required. The rest helps us quote faster.
 Prefer to talk? Call or text 817-210-7957 .
+Loading the quote form
+Still loading. You can also call or text 817-210-7957 or email info@dallaseventaudio.com , and we will send your quote within 24 hours.
 The HoneyBook form loads here. It will not render from a file opened off disk, because the widget needs a real https origin. It appears as soon as this page is served from dallaseventaudio.com.
-The quote form needs JavaScript. Call or text 817-210-7957 , or email info@dallaseventaudio.com and we will come straight back to you.
 ### What happens next
 1
 We read it today, and a person replies to you. If the date is already booked we tell you straight away.

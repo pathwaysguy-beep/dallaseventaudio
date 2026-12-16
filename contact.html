@@ -537,6 +537,24 @@ a.area-chip{ display:block; text-decoration:none; }
 .hb-embed{ min-height:1000px; }
 }
 .hb-fallback{ font-size:.95rem; line-height:1.7; color:var(--dim); }
+/* Bundle 170. The HoneyBook form is a large download, and until it arrived
+   this box was blank. A form-shaped placeholder sits here and goes away when
+   the form is in. If the form is slow it offers the phone and email. */
+.hb-embed{ position:relative; }
+.hb-wait{ position:absolute; left:0; right:0; top:0; z-index:0; }
+.hb-wait[hidden]{ display:none; }
+.hb-wait-t{ font-size:.95rem; color:var(--ink); margin:0 0 16px; }
+.hb-wait-t::after{ content:"..."; }
+.hb-wait-row{ height:52px; border-radius:10px; margin:0 0 14px;
+    border:1px solid var(--card-border);
+    background:linear-gradient(100deg, transparent 20%, color-mix(in srgb, var(--a1) 10%, transparent) 50%, transparent 80%) 0 0/220% 100% no-repeat, color-mix(in srgb, var(--bg-2) 60%, transparent);
+    animation:hbWait 1.4s linear infinite; }
+.hb-wait-row.tall{ height:120px; }
+.hb-slow{ font-size:.95rem; line-height:1.7; color:var(--ink); margin:0 0 16px; }
+.hb-slow a{ color:var(--a1); font-weight:700; }
+.hb-embed iframe{ position:relative; z-index:1; }
+@keyframes hbWait{ from{ background-position:120% 0, 0 0; } to{ background-position:-120% 0, 0 0; } }
+@media (prefers-reduced-motion: reduce){ .hb-wait-row{ animation:none; } }
 .form-note{ font-size:.95rem; line-height:1.6; color:var(--dim); margin:0 0 14px; }
 .hb-fallback a{ color:var(--a1); font-weight:700; }
 /* Bundle 155. A call and text line at the top of the form, phones only: the
@@ -1804,6 +1822,11 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
           <p class="form-note">Only your name, email, event date and event type are required. The rest helps us quote faster.</p>
           <p class="form-talk" data-section="form-talk">Prefer to talk? <a href="tel:8172107957">Call</a> or <a href="sms:+18172107957?&amp;body=Hi%2C%20I%27m%20planning%20an%20event%20and%20would%20like%20a%20quote.%20Date%3A%20%20Venue%3A%20%20Guests%3A%20">text</a> <span class="nw">817-210-7957</span>.</p>
           <div class="hb-embed" id="hbForm">
+            <div class="hb-wait" id="hbWait" role="status">
+              <p class="hb-wait-t">Loading the quote form</p>
+              <p class="hb-slow" id="hbSlow" hidden>Still loading. You can also call or text <a href="tel:8172107957">817-210-7957</a> or email <a href="mailto:info@dallaseventaudio.com">info@dallaseventaudio.com</a>, and we will send your quote within 24 hours.</p>
+              <div class="hb-wait-row"></div><div class="hb-wait-row"></div><div class="hb-wait-row"></div><div class="hb-wait-row"></div><div class="hb-wait-row tall"></div>
+            </div>
             <div class="hb-p-5fa0efd5871510000d2893ba-9"></div>
             <img height="1" width="1" style="display:none" src="https://www.honeybook.com/p.png?pid=5fa0efd5871510000d2893ba" alt="">
             <p class="hb-local" hidden>The HoneyBook form loads here. It will not render from a file opened off disk, because the widget needs a real https origin. It appears as soon as this page is served from dallaseventaudio.com.</p>
@@ -2037,6 +2060,47 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
     } else { loadHB(); }
     ['scroll','pointerdown','touchstart','keydown'].forEach(function(ev){ window.addEventListener(ev, loadHB, {capture:true, passive:true, once:true}); });
     window.addEventListener('hashchange', function(){ if(/^#quote/.test(location.hash)) loadHB(); });
+  })();
+  </script>
+  <script>
+  /* Bundle 170. The loading placeholder inside the form box. It is removed
+     when the HoneyBook frame has loaded (or 2.5 seconds after the frame is
+     added, whichever is first). If no frame has loaded 7 seconds after the
+     page asked for the form, the placeholder shows the phone and email
+     line. Opened from a file on disk the placeholder is hidden, because the
+     form cannot load there and the page shows its own note. */
+  (function(){
+    var box = document.getElementById('hbForm'), wait = document.getElementById('hbWait');
+    if(!box || !wait) return;
+    if(location.protocol === 'file:'){ wait.hidden = true; return; }
+    var gone = false, slowTimer = null;
+    function done(){ if(gone) return; gone = true; wait.hidden = true; if(slowTimer) clearTimeout(slowTimer); }
+    function watch(f){
+      if(f._hbw) return; f._hbw = true;
+      f.addEventListener('load', done);
+      setTimeout(done, 2500);
+    }
+    function scan(){ var f = box.querySelector('iframe'); if(f) watch(f); return !!f; }
+    function startSlow(){
+      if(slowTimer || gone) return;
+      slowTimer = setTimeout(function(){
+        if(gone) return;
+        var s = document.getElementById('hbSlow'); if(s) s.hidden = false;
+        try{ if(typeof window.gtag === 'function') window.gtag('event', 'quote_form_slow', { page_path: location.pathname }); }catch(e){}
+        try{ if(typeof window.clarity === 'function') window.clarity('event', 'quote_form_slow'); }catch(e){}
+      }, 7000);
+    }
+    if(!scan() && 'MutationObserver' in window){
+      new MutationObserver(function(m, o){ if(scan()) o.disconnect(); }).observe(box, { childList:true, subtree:true });
+    }
+    /* The slow timer starts when the page asks for the form: when the
+       HoneyBook script tag is added to the page. */
+    if(document.querySelector('script[src*="widget.honeybook.com"]')) startSlow();
+    else if('MutationObserver' in window){
+      new MutationObserver(function(m, o){
+        if(document.querySelector('script[src*="widget.honeybook.com"]')){ o.disconnect(); startSlow(); }
+      }).observe(document.documentElement, { childList:true, subtree:true });
+    }
   })();
   </script>
   <script>
