@@ -145,3 +145,21 @@
 /cold-spark-machine-rental       /services-extra  301
 /cold-spark-machine-rental/      /services-extra  301
 /cold-spark-machine-rental.html  /services-extra  301
+
+# Bundle 176 (19 Dec 2026): five posts Google never indexed, 0 search impressions in 90 days,
+# retired on Steve's go. Each goes to the closest live page on the same topic.
+/post/planning-the-perfect-event-with-professional-av-services  /post/a-beginners-guide-to-sound-equipment-rentals  301
+/post/planning-the-perfect-event-with-professional-av-services/  /post/a-beginners-guide-to-sound-equipment-rentals  301
+/post/planning-the-perfect-event-with-professional-av-services.html  /post/a-beginners-guide-to-sound-equipment-rentals  301
+/post/common-corporate-event-av-mistakes-to-avoid  /corporate-events  301
+/post/common-corporate-event-av-mistakes-to-avoid/  /corporate-events  301
+/post/common-corporate-event-av-mistakes-to-avoid.html  /corporate-events  301
+/post/integrating-av-technology-into-corporate-training-sessions  /corporate-events  301
+/post/integrating-av-technology-into-corporate-training-sessions/  /corporate-events  301
+/post/integrating-av-technology-into-corporate-training-sessions.html  /corporate-events  301
+/post/what-to-know-about-corporate-event-audio-services  /corporate-events  301
+/post/what-to-know-about-corporate-event-audio-services/  /corporate-events  301
+/post/what-to-know-about-corporate-event-audio-services.html  /corporate-events  301
+/post/why-event-sound-checks-are-worth-the-extra-time  /post/tips-for-planning-a-seamless-av-rehearsal-for-your-event  301
+/post/why-event-sound-checks-are-worth-the-extra-time/  /post/tips-for-planning-a-seamless-av-rehearsal-for-your-event  301
+/post/why-event-sound-checks-are-worth-the-extra-time.html  /post/tips-for-planning-a-seamless-av-rehearsal-for-your-event  301

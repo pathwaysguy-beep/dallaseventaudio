@@ -1880,3 +1880,25 @@ Desktop was fine because the groups are shorter in columns.
   on it on 15 and 18 December when it did nothing.
 - Steve is phasing out CO2 guns and cannons. Site copy about CO2 stays for
   now on his call (19 December); Google Ads carries co2 as a negative.
+
+## Five unindexed posts retired (bundle 176, 19 December 2026)
+
+- Steve, 19 December: "look at my non indexed pages let's rewrite or remove
+  the ones that are not performing", then "go 176". Search Console listed
+  ten posts as crawled or discovered and not indexed. Three of those were
+  already redirected in earlier bundles (the report was stale).
+- Retired with 301s in _redirects (bare, trailing slash and .html forms), each
+  with 0 search impressions and no lead in 90 days:
+  planning-the-perfect-event-with-professional-av-services to the beginner's
+  guide post; common-corporate-event-av-mistakes-to-avoid,
+  integrating-av-technology-into-corporate-training-sessions and
+  what-to-know-about-corporate-event-audio-services to /corporate-events;
+  why-event-sound-checks-are-worth-the-extra-time to the AV rehearsal post.
+- Kept: how-to-manage-sound-at-your-next-outdoor-event (16 impressions at
+  position 6, so the slug rule applies) and the ambient light rejecting
+  projector screen post (a specific product; due a rework).
+- Removed from blog.html (cards and the Blog schema list), sitemap.xml, llms
+  files, the search index and tools/imgsizes.json. Fourteen posts had a
+  "Keep reading" link to a retired post; each now points to a live post on
+  the same topic. No page links to a retired URL.
+
