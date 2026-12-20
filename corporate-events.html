@@ -336,6 +336,18 @@ html{ scroll-behavior:auto; }
 #jobs{ scroll-margin-top:110px; }
 .job-figs img{ display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--card-border); }
 .job-figs figcaption{ margin-top:.6em; font-size:.88rem; line-height:1.5; color:var(--dim); }
+.yt{ position:relative; aspect-ratio:16/9; border-radius:18px; overflow:hidden; border:1px solid var(--card-border); background:#000; margin-top:20px; }
+.yt button{ all:unset; cursor:pointer; position:absolute; inset:0; display:block; }
+.yt img{ width:100%; height:100%; object-fit:cover; display:block; opacity:.86; transition:opacity .2s; }
+.yt button:hover img, .yt button:focus-visible img{ opacity:1; }
+.yt button:focus-visible{ outline:2px solid var(--a1); outline-offset:-4px; }
+.yt .yt-btn{ position:absolute; left:50%; top:50%; width:76px; height:76px; margin:-38px 0 0 -38px; border-radius:50%; background:color-mix(in srgb, var(--a1) 88%, #000); box-shadow:0 10px 30px -8px rgba(0,0,0,.6); }
+.yt .yt-btn::after{ content:""; position:absolute; left:31px; top:24px; border-style:solid; border-width:14px 0 14px 22px; border-color:transparent transparent transparent #0b0b0b; }
+.yt .yt-cap{ position:absolute; left:16px; bottom:14px; right:16px; font-size:.86rem; color:#fff; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+.yt iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.yt-note{ margin-top:10px; font-size:.84rem; color:var(--dim); }
+.yt-wrap{ max-width:760px; margin:34px 0 0; }
+.yt-wrap .yt{ margin-top:0; }
 </style>
   <title>Corporate Event AV Company in Dallas | Dallas Event Audio</title>
   <meta name="description" content="Conference AV in Dallas-Fort Worth: sound, presenter mics with AI De-Feedback, projection and live streaming, run by our technicians. Quotes within 24 hours.">
@@ -741,6 +753,7 @@ a.chip::after{ content:' \2192'; opacity:.55; }
     ]
   }
   </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Do You Have to Use the Hotel's In-House AV? What to Ask Before You Book", "description": "What to expect and what to ask when you bring an outside AV company into a hotel meeting room in Dallas-Fort Worth: the third party vendor fee, the in-house technician, load in and parking, power from a spider box with 4 to 6 dedicated 20 amp circuits, and the certificate of insurance.", "thumbnailUrl": ["https://i.ytimg.com/vi/nd8wijNrsDg/hqdefault.jpg"], "uploadDate": "2026-12-19T20:20:00-06:00", "duration": "PT1M22S", "embedUrl": "https://www.youtube.com/embed/nd8wijNrsDg", "contentUrl": "https://www.youtube.com/watch?v=nd8wijNrsDg", "publisher": {"@type": "Organization", "name": "Dallas Event Audio", "url": "https://www.dallaseventaudio.com/"}}</script>
 
 <!-- chrome-sync:fonts -->
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -2007,6 +2020,17 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
       <div class="addon" data-reveal>
         Venue AV is optional. Most hotels and conference centers allow outside AV vendors, and the rest usually still allow you to bring specific elements. If you send us the venue name with your inquiry, we will tell you what their policy is before you commit to anything, and we handle the <a href="/contact">certificate of insurance</a> and load-in paperwork directly with them.
       </div>
+
+      <div class="yt-wrap" data-reveal>
+        <div class="yt" data-yt="nd8wijNrsDg" data-title="Do You Have to Use the Hotel&rsquo;s In-House AV? What to Ask Before You Book">
+          <button type="button" aria-label="Play video: Do You Have to Use the Hotel&rsquo;s In-House AV? What to Ask Before You Book">
+            <img src="https://i.ytimg.com/vi/nd8wijNrsDg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="yt-btn" aria-hidden="true"></span>
+            <span class="yt-cap">What to ask a hotel before you bring in outside AV, 1:22</span>
+          </button>
+        </div>
+        <p class="yt-note">The video loads from YouTube when you press play. <a href="https://www.youtube.com/watch?v=nd8wijNrsDg" rel="noopener">Watch on YouTube</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -2467,6 +2491,22 @@ html[data-palette="signal"]{ --dim:#cdd8d1; }
   </footer>
 
   <div class="grain-overlay" aria-hidden="true"></div>
+
+<script>
+(function(){
+  document.querySelectorAll('.yt[data-yt]').forEach(function(box){
+    var b=box.querySelector('button'); if(!b) return;
+    b.addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+box.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';
+      f.title=box.getAttribute('data-title')||'Video';
+      f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen=true;
+      box.innerHTML=''; box.appendChild(f);
+    });
+  });
+})();
+</script>
 
   <nav class="mbar" id="mbar" aria-label="Call, text or request a quote">
     <a href="tel:8172107957">Call</a>

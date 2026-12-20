@@ -195,6 +195,19 @@ four to fourteen days out get a phone ask, plus karaoke, job seekers and a
 single wording for cities beyond the delivery area. When /venues grows,
 regenerate the VENUES WE HAVE WORKED block from the page.
 
+Bundle 175 (19 December 2026, replaces the unpushed 174): the hotel in-house AV video is on
+/corporate-events. YouTube video nd8wijNrsDg ("Do You Have to Use the Hotel's
+In-House AV? What to Ask Before You Book", 1:22, HyperFrames motion graphics,
+ElevenLabs voice "Hope", published 19 December) sits under the "Venue AV is
+optional" note in the conference AV section, in the same click-to-load box as
+the projector page, with a VideoObject schema block. Its vertical Short is
+youtube.com/shorts/eyRqYTWmDgE and is not embedded. The script facts are
+Steve's (19 December): most DFW hotels charge a third party vendor fee, often
+require an in-house technician for the overhead lighting and monitor load in
+and load out; hotels charge outside vendors for power, and two projectors,
+sound and lighting typically use 4 to 6 dedicated 20 amp circuits from a
+spider box.
+
 Bundle 172 (19 December 2026): /venues gains two from paid HoneyBook jobs on
 17 December, 349 to 351. On at NorthPark Center (Dallas, corporate; Sound,
 DJ, Wireless mics): the On store's grand opening, 17 and 18 December; the
