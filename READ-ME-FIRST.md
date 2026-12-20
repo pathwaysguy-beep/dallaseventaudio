@@ -1902,3 +1902,20 @@ Desktop was fine because the groups are shorter in columns.
   "Keep reading" link to a retired post; each now points to a live post on
   the same topic. No page links to a retired URL.
 
+## ALR screen post reworked; 85 inch TV on a truss totem (bundle 177, 19 December 2026)
+
+- /post/ambient-light-rejecting-projector-screen-rental-dallas was never
+  indexed (Search Console: discovered, not indexed; 0 impressions in 90
+  days). Steve, 19 December: rework it. Same slug, title and H1. The body now
+  answers how an ALR screen works, why it needs an ultra short throw
+  projector, the matched set DEA rents (Epson PowerLite 700U and the 150 inch
+  Light-On CLR screen, as on /projector-screen-rental), where it fits and
+  when a standard screen or a TV is the better call. It links up to
+  /projector-screen-rental#bright-rooms, /corporate-events, /tv-rental-dallas
+  and the Willow Park demo post, and carries the hangar daylight photo the
+  projector page already uses. DFW search volume: "ambient light rejecting
+  screen" 170 a month, "alr projector screen" 170.
+- Steve, 19 December: the 85 inch TV goes on a truss totem. The 85 inch card
+  on /tv-rental-dallas and the chat assistant's TV line say so. The 32 to 65
+  inch sizes are on tripod stands.
+

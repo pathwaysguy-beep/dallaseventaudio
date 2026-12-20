@@ -215,7 +215,7 @@ PROJECTION, SCREENS AND VIDEO
 - Elite Screens CLR, 150 inch light-rejecting screen
 - Elite Screens, 120 inch tripod screen, matte white
 - Monogram projector, also called "logo in light." Available for ANY event type. Popular for weddings (couple's monogram) and corporate branding (company logo). Walls and ceilings only.
-- TVs, 32 inch, 43 inch, 55 inch, 65 inch, and an 85 inch from January 2027, on tripod floor stands (no rolling stands)
+- TVs, 32 inch, 43 inch, 55 inch, 65 inch, on tripod floor stands (no rolling stands), and an 85 inch from January 2027 on a truss totem
 - Live streaming, single or multi-camera. Available for ANY event type.
 
 DJ EQUIPMENT
