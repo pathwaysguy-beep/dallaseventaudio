@@ -7639,7 +7639,7 @@ CO2
 Live streaming
 TVs
 Search venues or cities
-349 venues
+351 venues
 That venue would be a new one for us. Tell us about your event and we will advance the room with your coordinator.
 ### Dallas
 The Adolphus Sound Wireless mics Projection
@@ -7664,6 +7664,7 @@ Dallas Market Center Sound
 Dallas Petroleum Club DJ
 DEC on Dragon DJ Sound Wireless mics
 Deep Ellum Art Co. DJ
+Devhouse Games Projection
 DoubleTree by Hilton Dallas Campbell Centre Sound Wireless mics
 DoubleTree by Hilton Dallas Near the Galleria Sound Wireless mics
 Dress Up Event Hall
@@ -7723,6 +7724,7 @@ Oak Highlands Brewery Sound Wireless mics
 Ocean Prime Sound Wireless mics Live stream
 The Oceanaire Seafood Room Sound Wireless mics
 Omni Dallas Hotel Clouds CO2 Stage lighting
+On at NorthPark Center Sound DJ Wireless mics
 Park City Club Sound Wireless mics
 Park House Sound Wireless mics
 Perkins Chapel Sound Uplighting

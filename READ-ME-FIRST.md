@@ -195,6 +195,19 @@ four to fourteen days out get a phone ask, plus karaoke, job seekers and a
 single wording for cities beyond the delivery area. When /venues grows,
 regenerate the VENUES WE HAVE WORKED block from the page.
 
+Bundle 172 (19 December 2026): /venues gains two from paid HoneyBook jobs on
+17 December, 349 to 351. On at NorthPark Center (Dallas, corporate; Sound,
+DJ, Wireless mics): the On store's grand opening, 17 and 18 December; the
+HoneyBook project is named NorthPark Center and Steve named the store.
+Devhouse Games (Dallas, corporate; Projection), added on Steve's call
+although it is a company's own space. Both names are added to the Dallas
+line of VENUES WE HAVE WORKED in dea-concierge/src/prompt.js (live only
+after `wrangler deploy`). Steve plans a gig post for each once he sends
+photos. Bundle 171 (NorthPark Center alone) was never pushed; 172 replaces
+it. Reviewed and left off: 3333 Lee Pkwy (the client's office) and the
+clubhouse at Vitruvian West apartments in Addison. llms-full.txt rebuilt;
+sitemap lastmod for /venues bumped.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
