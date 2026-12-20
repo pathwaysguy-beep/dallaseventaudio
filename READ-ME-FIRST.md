@@ -1833,7 +1833,7 @@ Desktop was fine because the groups are shorter in columns.
   event count is the measure of how often the form is slow.
 - Card quote links (pilot from bundle 157, CDJ and projector pages): with a
   mouse only the "Get a quote for this" line is the link now; touch screens
-  keep the whole card. Week one: 5 desktop card clicks, all on day one, no
+  keep the whole card. Week one: 3 desktop card clicks, all on day one (first written as 5, corrected in bundle 173), no
   form sent in those sessions and one immediate back-out; 5 phone taps on
   the CDJ page, 3 of which became texts to 817-210-7957. The texts are
   tracked in the project note claude/website-texts-log.md.
@@ -1850,3 +1850,20 @@ Desktop was fine because the groups are shorter in columns.
 - Not done, considered: starting the form download from the quote buttons on
   other pages. The download cannot carry across a page change, and a cache
   warm-up would touch the shared chrome on every page for an unknown gain.
+
+## TV page: tripod stands, 85 inch, Largest TV tile is a link (bundle 173, 19 December 2026)
+
+- Steve, 19 December: the TV stands are tripod stands. DEA has no rolling
+  stands. Every "rolling stand" and "stands roll" line on /tv-rental-dallas
+  is now tripod wording, in the page, the Service schema, the FAQ and its
+  schema answer, and the page summary in dea-concierge/src/prompt.js. Never
+  write that a TV rolls or moves between rooms on its stand.
+- TV sizes are 32, 43, 55 and 65 inch, and an 85 inch from January 2027.
+  The 85 inch card (id tv-85) sits below the 65 inch card (id tv-65) and says
+  it joins in January 2027; the stat tile says the same. Once the 85 is in
+  hand, drop the "from January 2027" wording. The 85 inch card says "floor
+  stand" only, because Steve has not said which stand it goes on.
+- The "Largest TV" stat tile is a link to #tv-65. Clarity recorded phone taps
+  on it on 15 and 18 December when it did nothing.
+- Steve is phasing out CO2 guns and cannons. Site copy about CO2 stays for
+  now on his call (19 December); Google Ads carries co2 as a negative.
