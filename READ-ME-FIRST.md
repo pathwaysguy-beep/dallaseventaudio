@@ -232,6 +232,14 @@ at Wedding on projects entered by hand, so check it against the job before
 tagging. Devhouse Games was a video game launch party. The chat assistant's
 venue list matches the page (live only after `wrangler deploy`).
 
+Bundle 183 (21 December 2026): the AV rehearsal post
+(/post/tips-for-planning-a-seamless-av-rehearsal-for-your-event) gains a
+sound check section (id "sound-check"), a new description and a copy pass;
+slug, title and H1 unchanged. Bundle 176 redirected the sound check post here
+on Google data, and Bing Webmaster Tools then showed that post was one of our
+most cited pages in Bing AI answers, while this one never said "sound check".
+Check Bing AI Performance as well as Search Console before retiring a post.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
