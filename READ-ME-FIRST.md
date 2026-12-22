@@ -1929,3 +1929,26 @@ Desktop was fine because the groups are shorter in columns.
 - Goes live only after a wrangler deploy. Then send one test question and
   check the Worker log for "CHAT primary model failed"; if it appears, the
   chat is running on the fallback.
+
+## Corporate DJ page: MC, proof and links (bundle 180, 21 December 2026; replaces the unpushed 179)
+
+- Steve, 21 December: DEA DJs MC at corporate events. The page, its FAQ and
+  schema, and the chat assistant's prompt (v11.2) now say so. This replaces
+  the bundle 169 note that no MC claim is made.
+- /corporate-event-dj-dallas: the H1 now says sound, microphones and lighting
+  come from one crew (lighting is an add-on package, so "included" was wrong);
+  three unsupported frequency lines removed; a card
+  for the Pegasus Bank holiday party (name cleared by Steve; a returning
+  client), a card for the CiboDivino Centro post (a TV rental, not a DEA DJ
+  booking) and Brandon Klekar's Google review added; "DJ for corporate events"
+  is in a heading. New links in from /karaoke-rental-dallas, /fort-worth and
+  the corporate holiday party post.
+- /karaoke-rental-dallas: "karaoke equipment rental" added once.
+- /tv-rental-dallas: the intro, the sizes line and the schema now put the 32
+  to 65 inch sizes on tripod stands and the 85 inch on a truss totem from
+  January 2027.
+- Three photos from the Pegasus Bank party (11 December 2026, exported from
+  Steve's Photos library): the main photo and two in Experience on the page,
+  one on the corporate holiday party post. The originals of IMG_3335 and
+  IMG_3336 show a photo booth in a doorway; the crop leaves it out because
+  DEA does not offer photo booths. Do not use those originals uncropped.
