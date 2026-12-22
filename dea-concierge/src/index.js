@@ -336,7 +336,7 @@ async function callDigestModel(env, model, useEffort, userText) {
   });
   const data = await res.json();
   if (!res.ok) throw new Error("anthropic " + res.status + " " + (data && data.error && data.error.type));
-  // Opus 5.5 returns thinking blocks alongside the text; keep only text.
+  // Opus 5.6 returns thinking blocks alongside the text; keep only text.
   const text = (data.content || []).filter((b) => b.type === "text").map((b) => b.text || "").join("").trim();
   if (!text) throw new Error("empty digest from " + model + " (stop_reason " + (data.stop_reason || "?") + ")");
   return text;
@@ -350,7 +350,7 @@ async function summarizeDay(env, day, rows) {
 <transcripts id="${id}">
 ${digestPack(rows)}
 </transcripts id="${id}">`;
-  // The digest runs on DIGEST_MODEL (Opus 5.5 at low effort) and falls back
+  // The digest runs on DIGEST_MODEL (Opus 5.6 at low effort) and falls back
   // to the chat model once if that call fails, so a bad day for one model
   // never costs Steve his morning email.
   const primary = env.DIGEST_MODEL || "";
@@ -361,7 +361,7 @@ ${digestPack(rows)}
       console.error("DIGEST primary model failed, falling back", primary, String(e));
     }
   }
-  const chatModel = env.MODEL || "claude-sonnet-5-5";
+  const chatModel = env.MODEL || "claude-sonnet-5-6";
   return await callDigestModel(env, chatModel, thinks(chatModel), userText);
 }
 __name(summarizeDay, "summarizeDay");
@@ -552,8 +552,8 @@ var index_default = {
     ];
     // Bundle 131: MODEL first, then FALLBACK_MODEL once if that call fails
     // or returns no text.
-    const primary = env.MODEL || "claude-sonnet-5-5";
-    const backup = env.FALLBACK_MODEL || "claude-sonnet-4-5";
+    const primary = env.MODEL || "claude-sonnet-5-6";
+    const backup = env.FALLBACK_MODEL || "claude-sonnet-5-5";
     let raw = null;
     try {
       raw = await callChatModel(env, primary, system, checked.history);

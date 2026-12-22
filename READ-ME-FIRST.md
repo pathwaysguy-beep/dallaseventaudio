@@ -1919,3 +1919,13 @@ Desktop was fine because the groups are shorter in columns.
   on /tv-rental-dallas and the chat assistant's TV line say so. The 32 to 65
   inch sizes are on tripod stands.
 
+## Chat assistant on Sonnet 5.6, digest on Opus 5.6 (bundle 178, 21 December 2026)
+
+- dea-concierge/wrangler.jsonc: MODEL claude-sonnet-5-6 (was
+  claude-sonnet-5-5), FALLBACK_MODEL claude-sonnet-5-5 (was
+  claude-sonnet-4-5), DIGEST_MODEL claude-opus-5-6 (was claude-opus-5-5).
+  The defaults in src/index.js and the tests match. Effort stays low. The
+  prompt is unchanged. No page changes.
+- Goes live only after a wrangler deploy. Then send one test question and
+  check the Worker log for "CHAT primary model failed"; if it appears, the
+  chat is running on the fallback.
