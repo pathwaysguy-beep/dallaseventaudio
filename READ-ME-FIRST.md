@@ -1952,3 +1952,15 @@ Desktop was fine because the groups are shorter in columns.
   one on the corporate holiday party post. The originals of IMG_3335 and
   IMG_3336 show a photo booth in a doorway; the crop leaves it out because
   DEA does not offer photo booths. Do not use those originals uncropped.
+
+## 85 inch TV card and tile, Pegasus Bank wording (bundle 181, 21 December 2026)
+
+- /tv-rental-dallas: the "Largest TV" tile now scrolls to the 85 inch card
+  (it went to the 65). Two details Steve never supplied are gone from that
+  card: a head count and a description of the totem's base. Say "truss totem"
+  and nothing more about how it is built.
+- /corporate-event-dj-dallas: the Pegasus Bank card says a returning client
+  since 2021. Never write "annual" or "every year" for this client: Steve
+  confirmed 2025 was skipped.
+- Chat prompt v11.3: the TV page summary put the 85 inch on a tripod stand,
+  against the inventory line. Both now say truss totem from January 2027.

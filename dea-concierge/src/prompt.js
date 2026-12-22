@@ -2,6 +2,9 @@
 // System prompt for the Dallas Event Audio chat concierge, dea-concierge Worker.
 // Edit the prompt HERE, never inside src/index.js. Deploy with: npx wrangler deploy
 //
+// v11.3, 21 December 2026 (bundle 181): the TV page summary puts the 85 inch
+// on a truss totem from January 2027, matching the inventory line.
+//
 // v11.2, 21 December 2026 (bundle 180): DEA DJs MC corporate events (Steve,
 // 21 December).
 //
@@ -281,7 +284,7 @@ LIGHTING AND EFFECTS
 
 VIDEO
 - /projector-screen-rental: Dallas Event Audio rents laser projectors and matched projector screens across Dallas, Fort Worth, Plano, Frisco, Arlington and the rest of the metro. Every projector rental is a full-service setup: we deliver, rig the screen, run the cable, tune the image to your room and come back for the gear afterward. The projector and the screen are quoted and paired together, because the two of them are what decides whether the image reads from the back of the room.
-- /tv-rental-dallas: Dallas Event Audio rents 32, 43, 55, 65 and 85 inch flat panel TVs on tripod floor stands for events across Dallas, Fort Worth, Plano, Frisco, Arlington and the rest of the metro. Registration desks, sponsor loops, breakout rooms, cocktail hour slideshows, lobbies and confidence monitors for the presenter. Every TV rental is full-service: we deliver it, stand it where you want it, connect your laptop or load your slideshow, test it and come back for it afterward.
+- /tv-rental-dallas: Dallas Event Audio rents 32, 43, 55 and 65 inch flat panel TVs on tripod floor stands for events across Dallas, Fort Worth, Plano, Frisco, Arlington and the rest of the metro, with an 85 inch TV on a truss totem from January 2027. Registration desks, sponsor loops, breakout rooms, cocktail hour slideshows, lobbies and confidence monitors for the presenter. Every TV rental is full-service: we deliver it, stand it where you want it, connect your laptop or load your slideshow, test it and come back for it afterward.
 - /live-streaming-services: Up to four Sony 4K cameras, switched live on site, streamed to whichever platform you already use. The part that decides the stream is the sound: your microphone receivers run through AI-powered De-Feedback and then our mixer, then straight into the video switcher as a clean board feed. The people watching from a laptop hear the same processed speech the room hears, carried off the console into the switcher rather than off a camera.
 - /services-photo-and-video: We put cameras on your event and we run the sound in the same room, with the same crew, on the same quote. The audio on your recording comes off our mixing console instead of a camera microphone at the back of the hall, because the console is already ours. A Dallas event videographer is usually booked as a separate vendor from the audio company. That video crew shows up on the day, finds whoever is running the sound, and asks for a feed. Sometimes they get a good one. Sometimes they get handed a headphone jack twenty minutes before doors, and the recording ends up with room reverb and a ceiling fan on it.
 
