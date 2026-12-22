@@ -7656,7 +7656,7 @@ CO2
 Live streaming
 TVs
 Search venues or cities
-351 venues
+352 venues
 That venue would be a new one for us. Tell us about your event and we will advance the room with your coordinator.
 ### Dallas
 The Adolphus Sound Wireless mics Projection
@@ -7703,7 +7703,7 @@ The Henry Sound Wireless mics
 Hilton Anatole
 Hilton Dallas Lincoln Centre DJ Uplighting
 Hotel Crescent Court Sound DJ Wireless mics
-Hotel Swexan
+Hotel Swexan DJ
 Hotel ZaZa Dallas Uptown DJ
 House of Jones DJ
 Howell and Dragon Sound Wireless mics Stage lighting
@@ -7775,7 +7775,7 @@ Y.O. Ranch Steakhouse Sound Wireless mics
 Yardbird Sound Wireless mics
 Zuri Event Center Clouds
 ### Fort Worth
-The 4 Eleven
+The 4 Eleven Sound DJ
 Amon Carter Center at Lena Pope
 Area 51 Event Center
 The Ashton Depot Sound Wireless mics DJ
@@ -7783,7 +7783,7 @@ Bowie House Uplighting Stage lighting
 C.R. Smith Museum Sound Wireless mics Projection
 City Club of Fort Worth Uplighting Clouds
 Colonial Country Club Uplighting Stage lighting Clouds
-Cooper's Old Time Pit Bar-B-Que
+Cooper's Old Time Pit Bar-B-Que Projection Sound Wireless mics
 The Crescent Hotel DJ Sound
 Dalmore Event Venue Clouds CO2
 Del Frisco's Double Eagle Steakhouse Live stream TVs
@@ -7801,7 +7801,7 @@ Marriott DFW Airport South Sound Projection Live stream
 Marty Leonard Community Chapel DJ
 Omni Fort Worth Hotel Sound Wireless mics Projection
 The Paddock at Champions Circle Clouds
-Palmwood Events
+PalmWood Event & Conference Sound DJ Wireless mics
 Panther Island Brewing
 Radisson Hotel Fort Worth North Fossil Creek Live stream
 The Rail
@@ -7850,7 +7850,7 @@ National Medal of Honor Museum Sound Wireless mics
 Shackelford Junior High School Uplighting
 Sheraton Arlington Hotel Sound Wireless mics Clouds
 The Springs Event Venue, Arlington Clouds Sound Uplighting
-Ten10 Events
+Ten10 Events DJ Wireless mics
 Texas Live! DJ
 ### Plano
 Crystal Banquet DJ Wireless mics
@@ -7948,6 +7948,7 @@ Craft & Vine Roanoke Sound Wireless mics
 Create Church Richardson Stage lighting
 Cross Creek Ranch Parker Clouds
 Denton Civic Center Denton Sound Wireless mics Projection
+DFW Airport DPS Headquarters DFW Airport TVs
 Double S Ranch Glen Rose DJ
 DoubleTree by Hilton Dallas Richardson Richardson Projection
 The Eagle Historic Warehouse Hillsboro

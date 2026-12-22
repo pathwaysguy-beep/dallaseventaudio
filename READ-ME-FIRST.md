@@ -221,6 +221,17 @@ it. Reviewed and left off: 3333 Lee Pkwy (the client's office) and the
 clubhouse at Vitruvian West apartments in Addison. llms-full.txt rebuilt;
 sitemap lastmod for /venues bumped.
 
+Bundle 182 (21 December 2026): /venues gains DFW Airport DPS Headquarters
+(corporate; TVs) on Steve's call, 351 to 352. Five venues added in bundles
+160 and 161 with no service line now have one: PalmWood Event & Conference
+(renamed from "Palmwood Events" to match our post; services from the post),
+Hotel Swexan (DJ, now tagged wedding), Ten10 Events, Cooper's Old Time Pit
+Bar-B-Que and The 4 Eleven. The last four come from the client's HoneyBook
+inquiry, which shows what was asked for. HoneyBook's event type is often left
+at Wedding on projects entered by hand, so check it against the job before
+tagging. Devhouse Games was a video game launch party. The chat assistant's
+venue list matches the page (live only after `wrangler deploy`).
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,
