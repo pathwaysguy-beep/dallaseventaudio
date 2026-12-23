@@ -240,6 +240,16 @@ on Google data, and Bing Webmaster Tools then showed that post was one of our
 most cited pages in Bing AI answers, while this one never said "sound check".
 Check Bing AI Performance as well as Search Console before retiring a post.
 
+Bundle 185 (22 December 2026; 184 was never applied): pressing play on an embedded YouTube box now
+sends the GA4 event video_play (video_id, video_title, page_path) on the five
+pages that carry one: the home page, /corporate-events,
+/projector-screen-rental, the clouds page and the speakers post. The call sits
+in each page's .yt loader script, so copy the current loader when a new video
+goes on a page. It is a plain event, not a key event. The /corporate-events FAQ
+"Do we have to use the venue's in-house AV?" (visible answer and schema) now
+carries Steve's hotel facts from the in-house AV video: vendor fee, in-house
+technician, monitored load-in and load-out, power and the spider box.
+
 ## The shape of the project
 
 dallaseventaudio.com is live on Cloudflare Pages, as static HTML in this repo,

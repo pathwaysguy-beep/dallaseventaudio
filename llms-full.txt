@@ -1059,7 +1059,7 @@ Yes. We treat the keynote room and the breakout rooms as a single production. Th
 Do you offer live streaming and hybrid support?
 Yes. We patch the stream feed directly from our mixer rather than relying on a camera microphone, so remote attendees hear the same processed, De-Feedback’d speech as the room. Multi-camera setups, remote presenter connections and recording are all available. There is more detail on the live streaming page.
 Do we have to use the venue’s in-house AV?
-Usually you can bring us in. Most hotels and conference centers in Dallas-Fort Worth allow outside AV vendors, and many that restrict certain elements still allow the rest. Send us the venue name with your inquiry and we will confirm their policy before you commit to anything, then deal with their operations team on load-in, dock access and paperwork directly.
+Usually you can bring us in. Most Dallas-Fort Worth hotels charge a fee for an outside AV vendor, and many require an in-house technician for the room’s overhead lighting and monitor load-in and load-out. Hotels also charge for power, so ask about a spider box: two projectors, sound and lighting typically use 4 to 6 dedicated 20 amp circuits. Send us the venue name and we will confirm their policy before you commit to anything, then handle load-in and the certificate of insurance with them directly.
 Are you insured? Can you provide a COI for our venue?
 Yes. We are fully insured and routinely provide certificates of insurance naming the venue as required. Send us the venue’s requirements with your booking and we will have the certificate issued and sent to them directly, well ahead of your load-in date.
 Can you support a recurring meeting series?
